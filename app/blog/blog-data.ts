@@ -7,8 +7,11 @@ export interface BlogPost {
   category: string;
   readTime: string;
   publishedDate: string;
+  isoDate?: string;
   author: string;
   heroImage: string;
+  heroImageAlt?: string;
+  heroImageCaption?: string;
   summary: string;
   tableOfContents: { id: string; label: string }[];
   faqs: { q: string; a: string }[];
@@ -16,6 +19,76 @@ export interface BlogPost {
 }
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'india-commonwealth-kabaddi-championship-2026-double-title',
+    title: "India's Kabaddi Double: How the Men and Women Won the Inaugural Commonwealth Titles",
+    shortTitle: "India's Commonwealth Kabaddi Double",
+    metaTitle: "India's Kabaddi Double: How the Men and Women Won the Inaugural Commonwealth Titles",
+    metaDescription: 'India won both titles at the inaugural Commonwealth Kabaddi Championship 2026. The men beat Sri Lanka 54–20 and the women defeated Uganda 35–15.',
+    category: 'Daily Sports News',
+    readTime: '3 Min Read',
+    publishedDate: '24 November 2026',
+    isoDate: '2026-11-24T00:00:00+05:30',
+    author: 'RAMJI247 Editorial & Sports Desk',
+    heroImage: '/images/blog/ramji247id-com-daily-sports-news-24-nov-2026.webp',
+    heroImageAlt: 'Indian kabaddi team celebrating with a trophy after a championship final',
+    heroImageCaption: "India completed a historic men's and women's title double at the inaugural Commonwealth Kabaddi Championship.",
+    summary: "India completed a historic men's and women's title double at the inaugural Commonwealth Kabaddi Championship 2026 in Ahmedabad. The men defeated Sri Lanka 54–20, while the women beat Uganda 35–15.",
+    tableOfContents: [
+      { id: 'memorable-double', label: 'India complete a memorable double' },
+      { id: 'mens-final', label: "The men's final: a commanding performance" },
+      { id: 'womens-final', label: "The women's team finish unbeaten" },
+      { id: 'why-the-double-matters', label: 'Why the double matters' },
+      { id: 'the-takeaway', label: 'The takeaway' },
+      { id: 'sources', label: 'Sources' }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="memorable-double">India complete a memorable double</h2>
+      <p>
+        India's men's and women's teams both finished as champions at the inaugural Commonwealth Kabaddi Championship 2026 in Ahmedabad on 31 October. The men defeated Sri Lanka 54–20, while the women beat Uganda 35–15.
+      </p>
+      <p>
+        The double gave India both inaugural titles and underlined the country's strength across the two competitions.
+      </p>
+
+      <h2 id="mens-final">The men's final: a commanding performance</h2>
+      <p>
+        India's men controlled the final against Sri Lanka. Aditya Shinde led the attack with 10 raid points, while Bharat Hooda added eight. In defence, Yogesh Dahiya recorded a High 5 after succeeding with all five of his tackle attempts.
+      </p>
+      <p>
+        India scored 30 raid points and 14 tackle points, and inflicted four all-outs without conceding one.
+      </p>
+
+      <h2 id="womens-final">The women's team finish unbeaten</h2>
+      <p>
+        The women's side capped an unbeaten campaign with a 35–15 win over Uganda. Sakshi led the scoring with nine raid points, while Anu added six and captain Nidhi Sharma contributed five.
+      </p>
+      <p>
+        Ritu and Suman strengthened the defence with four tackle points each, helping India keep Uganda's scoring under control.
+      </p>
+
+      <h2 id="why-the-double-matters">Why the double matters</h2>
+      <p>
+        Winning both finals is significant not only because of the trophies, but also because the performances came from different strengths. The men's team combined sharp raiding with a highly effective defence, while the women's side produced a disciplined all-round display throughout the tournament.
+      </p>
+
+      <h2 id="the-takeaway">The takeaway</h2>
+      <p>
+        The inaugural Commonwealth Kabaddi Championship ended with India at the top in both categories. The results give the teams a strong platform and offer supporters plenty of names to follow in the next international campaign.
+      </p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Pro Kabaddi official men's final report: <a href="https://www.prokabaddi.com/news/commonwealth-kabaddi-championship-2026-india-men-champions-beat-sri-lanka-final" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">prokabaddi.com (Men's Final)</a></li>
+        <li>Pro Kabaddi official women's final report: <a href="https://www.prokabaddi.com/news/commonwealth-kabaddi-championship-2026-india-women-champions-beat-uganda-final" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">prokabaddi.com (Women's Final)</a></li>
+      </ul>
+
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This article reflects the cited reporting and official information available on 24 November 2026.
+      </p>
+    `
+  },
   {
     slug: 'online-sports-platform-account-security-best-practices',
     title: 'Online Sports Platform Account Security: 2FA, Session Management & Anti-Phishing Guide',

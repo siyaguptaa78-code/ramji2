@@ -38,14 +38,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: postUrl,
       siteName: 'RAMJI247 ID',
       type: 'article',
-      publishedTime: '2026-11-18T00:00:00+05:30',
+      publishedTime: post.isoDate || '2026-11-18T00:00:00+05:30',
       authors: [post.author],
       images: [
         {
           url: `https://www.ramji247id.com${post.heroImage}`,
           width: 1200,
           height: 630,
-          alt: post.title,
+          alt: post.heroImageAlt || post.title,
         },
       ],
     },
@@ -64,74 +64,80 @@ export default function ArticlePage({ params }: PageProps) {
 
   const otherPosts = RAMJI2_BLOG_POSTS.filter((p) => p.slug !== post.slug);
   const postUrl = `https://www.ramji247id.com/blog/${post.slug}`;
+  const publishedIso = post.isoDate || '2026-11-18T00:00:00+05:30';
+
+  const graphNodes: Record<string, unknown>[] = [
+    {
+      '@type': 'BlogPosting',
+      '@id': `${postUrl}#article`,
+      headline: post.title,
+      description: post.metaDescription,
+      image: `https://www.ramji247id.com${post.heroImage}`,
+      datePublished: publishedIso,
+      dateModified: publishedIso,
+      author: {
+        '@type': 'Organization',
+        name: post.author,
+        url: 'https://www.ramji247id.com',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'RAMJI247',
+        url: 'https://www.ramji247id.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.ramji247id.com/images/logo.png',
+        },
+      },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': postUrl,
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${postUrl}#breadcrumb`,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://www.ramji247id.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Blog',
+          item: 'https://www.ramji247id.com/blog',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: post.shortTitle,
+          item: postUrl,
+        },
+      ],
+    },
+  ];
+
+  if (post.faqs.length > 0) {
+    graphNodes.push({
+      '@type': 'FAQPage',
+      '@id': `${postUrl}#faq`,
+      mainEntity: post.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: f.a,
+        },
+      })),
+    });
+  }
 
   const jsonLdData = {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'BlogPosting',
-        '@id': `${postUrl}#article`,
-        headline: post.title,
-        description: post.metaDescription,
-        image: `https://www.ramji247id.com${post.heroImage}`,
-        datePublished: '2026-11-18T00:00:00+05:30',
-        dateModified: '2026-11-18T00:00:00+05:30',
-        author: {
-          '@type': 'Organization',
-          name: post.author,
-          url: 'https://www.ramji247id.com',
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'RAMJI247',
-          url: 'https://www.ramji247id.com',
-          logo: {
-            '@type': 'ImageObject',
-            url: 'https://www.ramji247id.com/images/logo.png',
-          },
-        },
-        mainEntityOfPage: {
-          '@type': 'WebPage',
-          '@id': postUrl,
-        },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `${postUrl}#breadcrumb`,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Home',
-            item: 'https://www.ramji247id.com',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Blog',
-            item: 'https://www.ramji247id.com/blog',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: post.shortTitle,
-            item: postUrl,
-          },
-        ],
-      },
-      {
-        '@type': 'FAQPage',
-        '@id': `${postUrl}#faq`,
-        mainEntity: post.faqs.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: f.a,
-          },
-        })),
-      },
-    ],
+    '@graph': graphNodes,
   };
 
   return (
@@ -166,13 +172,18 @@ export default function ArticlePage({ params }: PageProps) {
         </h1>
 
         {/* Hero Graphic */}
-        <div className="rounded-2xl overflow-hidden border border-white/10 mb-8 bg-neutral-900 shadow-2xl">
+        <figure className="rounded-2xl overflow-hidden border border-white/10 mb-8 bg-neutral-900 shadow-2xl">
           <img
             src={post.heroImage}
-            alt={post.title}
+            alt={post.heroImageAlt || post.title}
             className="w-full h-auto object-cover"
           />
-        </div>
+          {post.heroImageCaption && (
+            <figcaption className="px-4 py-3 text-xs text-neutral-400 border-t border-white/10 bg-neutral-950/60">
+              {post.heroImageCaption}
+            </figcaption>
+          )}
+        </figure>
 
         {/* Executive Summary Callout */}
         <div className="rounded-xl bg-gradient-to-r from-amber-500/10 to-transparent border-l-4 border-amber-500 p-5 mb-8">
@@ -212,29 +223,31 @@ export default function ArticlePage({ params }: PageProps) {
       />
 
       {/* FAQ Section */}
-      <section className="mt-14 pt-10 border-t border-white/10" id="faqs">
-        <div className="flex items-center gap-2 mb-6">
-          <HelpCircle size={22} className="text-amber-400" />
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
-            Frequently Asked Questions
-          </h2>
-        </div>
-        <div className="space-y-4">
-          {post.faqs.map((faq, idx) => (
-            <div
-              key={idx}
-              className="rounded-xl bg-neutral-900/50 border border-white/10 p-5"
-            >
-              <h3 className="text-sm sm:text-base font-bold text-white mb-2">
-                {faq.q}
-              </h3>
-              <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed m-0">
-                {faq.a}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+      {post.faqs.length > 0 && (
+        <section className="mt-14 pt-10 border-t border-white/10" id="faqs">
+          <div className="flex items-center gap-2 mb-6">
+            <HelpCircle size={22} className="text-amber-400" />
+            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <div className="space-y-4">
+            {post.faqs.map((faq, idx) => (
+              <div
+                key={idx}
+                className="rounded-xl bg-neutral-900/50 border border-white/10 p-5"
+              >
+                <h3 className="text-sm sm:text-base font-bold text-white mb-2">
+                  {faq.q}
+                </h3>
+                <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed m-0">
+                  {faq.a}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Author & Editorial Attribution */}
       <div className="mt-12 rounded-xl bg-neutral-900/60 border border-white/10 p-6 flex flex-col sm:flex-row items-center gap-4">

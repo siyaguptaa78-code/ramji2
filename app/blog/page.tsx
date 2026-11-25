@@ -39,7 +39,7 @@ export default function BlogHubPage() {
               <Link href={`/blog/${featuredPost.slug}`} className="block overflow-hidden rounded-xl border border-white/10">
                 <img
                   src={featuredPost.heroImage}
-                  alt={featuredPost.title}
+                  alt={featuredPost.heroImageAlt || featuredPost.title}
                   className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
                 />
               </Link>
@@ -86,7 +86,7 @@ export default function BlogHubPage() {
               <Link href={`/blog/${post.slug}`} className="block overflow-hidden border-b border-white/10">
                 <img
                   src={post.heroImage}
-                  alt={post.title}
+                  alt={post.heroImageAlt || post.title}
                   className="w-full h-56 object-cover hover:scale-105 transition-transform duration-300"
                 />
               </Link>
