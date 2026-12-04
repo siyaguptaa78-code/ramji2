@@ -67,7 +67,7 @@ export default function BlogHubPage() {
                 href={`/blog/${featuredPost.slug}`}
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-400 hover:text-white transition-colors"
               >
-                <span>Read Full Security Guide</span>
+                <span>Read Full Article</span>
                 <ArrowRight size={14} />
               </Link>
             </div>

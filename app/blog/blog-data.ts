@@ -20,6 +20,83 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-vs-japan-womens-asian-champions-trophy-2026-preview',
+    title: "India vs Japan Women's Asian Champions Trophy: Final League Match Could Shape the Semi-Finals",
+    shortTitle: "India vs Japan Women's Asian Champions Trophy",
+    metaTitle: "India vs Japan Women's Asian Champions Trophy: Final League Match Could Shape the Semi-Finals",
+    metaDescription: "India face Japan in their final league-stage match of the Women's Asian Champions Trophy 2026 in Bhopal on November 25. Here's why the fixture matters.",
+    category: 'Daily Sports Editorial',
+    readTime: '2 Min Read',
+    publishedDate: '25 November 2026',
+    isoDate: '2026-11-25T00:00:00+05:30',
+    author: 'RAMJI247 Editorial & Sports Desk',
+    heroImage: '/images/blog/ramji247id-com-25-nov-2026.webp',
+    heroImageAlt: "Indian women's hockey team in a focused huddle before an international match",
+    heroImageCaption: "India's women prepare for their final league-stage fixture against Japan in Bhopal.",
+    summary: "India's women's hockey team face Japan in their final league-stage match of the Women's Asian Champions Trophy 2026 in Bhopal on Wednesday, November 25, with knockout positioning on the line.",
+    tableOfContents: [
+      { id: 'india-face-japan', label: 'India face Japan in a key fixture' },
+      { id: 'why-this-match-matters', label: 'Why this match matters' },
+      { id: 'areas-india-must-get-right', label: 'The areas India must get right' },
+      { id: 'what-supporters-should-look-for', label: 'What supporters should look for' },
+      { id: 'match-details', label: 'Match details' },
+      { id: 'sources', label: 'Sources' }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="india-face-japan">India face Japan in a key fixture</h2>
+      <p>
+        India's women's hockey team are set to face Japan in their final league-stage match of the Women's Asian Champions Trophy 2026 in Bhopal on Wednesday, November 25.
+      </p>
+      <p>
+        The fixture arrives as the league phase approaches its conclusion and the semi-final picture takes shape.
+      </p>
+
+      <h2 id="why-this-match-matters">Why this match matters</h2>
+      <p>
+        A final league match can influence a team's position going into the knockout stage, where one difficult performance can end a title campaign.
+      </p>
+      <p>
+        For India, playing in Bhopal also brings home support. The team will want to use that atmosphere while staying disciplined against a Japan side known for structured hockey.
+      </p>
+
+      <h2 id="areas-india-must-get-right">The areas India must get right</h2>
+      <p>
+        India will need quick ball movement, space in the attacking circle and accurate penalty-corner execution. Defensive organisation will be equally important when Japan build patiently.
+      </p>
+      <p>
+        At this stage of a tournament, converting chances can be the difference between a comfortable result and a tense finish.
+      </p>
+
+      <h2 id="what-supporters-should-look-for">What supporters should look for</h2>
+      <p>
+        Watch India's start, the quality of circle entries and how effectively the team handles Japan's pressing game. The match is also a test of India's readiness for the knockout rounds.
+      </p>
+      <p>
+        Check the tournament's official updates after the match for the final score and standings.
+      </p>
+
+      <h2 id="match-details">Match details</h2>
+      <ul>
+        <li><strong>Fixture:</strong> India vs Japan.</li>
+        <li><strong>Tournament:</strong> Women's Asian Champions Trophy 2026.</li>
+        <li><strong>Stage:</strong> Final league-stage match.</li>
+        <li><strong>Venue:</strong> Bhopal, India.</li>
+        <li><strong>Date:</strong> Wednesday, 25 November 2026.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>NDTV Profit match listing: <a href="https://www.ndtvprofit.com/sports?update=1425595877" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">ndtvprofit.com</a></li>
+        <li>Economic Times sports headlines: <a href="https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-november-25-check-latest-india-international-business-and-sports-news/articleshow/136131424.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">economictimes.indiatimes.com</a></li>
+      </ul>
+
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from the sources listed and information available on 25 November 2026.
+      </p>
+    `
+  },
+  {
     slug: 'india-commonwealth-kabaddi-championship-2026-double-title',
     title: "India's Kabaddi Double: How the Men and Women Won the Inaugural Commonwealth Titles",
     shortTitle: "India's Commonwealth Kabaddi Double",
