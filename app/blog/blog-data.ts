@@ -12,6 +12,8 @@ export interface BlogPost {
   heroImage: string;
   heroImageAlt?: string;
   heroImageCaption?: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   summary: string;
   tableOfContents: { id: string; label: string }[];
   faqs: { q: string; a: string }[];
@@ -19,6 +21,273 @@ export interface BlogPost {
 }
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'big-bash-league-chennai-opener-december-12-2026',
+    title: "Big Bash League's Chennai Opener: Why the Historic India Fixture Matters",
+    shortTitle: "Big Bash League's Historic Chennai Opener",
+    metaTitle: "BBL Chennai Opener 2026: Renegades vs Scorchers | Ramji247 ID",
+    metaDescription: "The Big Bash League will begin its 2026-27 season in Chennai on December 12. Here is why the Renegades vs Scorchers fixture is a landmark for the league.",
+    category: "Daily Sports Update",
+    readTime: "2 Min Read",
+    publishedDate: "2 December 2026",
+    isoDate: "2026-12-02T00:00:00+05:30",
+    author: "RAMJI247 Editorial & Sports Desk",
+    heroImage: '/images/blog/ramji247id-com-02-dec-2026.webp',
+    heroImageAlt: "Illustrative night view of a packed cricket stadium in Chennai ahead of the Big Bash League opener",
+    heroImageCaption: "Illustrative AI-generated image for editorial context; not an actual event photograph.",
+    heroImageWidth: 360,
+    heroImageHeight: 160,
+    summary: "The Big Bash League is about to take a major step beyond its home market. The 2026-27 season opener is scheduled for Chennai on December 12, making it the first regular-season BBL match played outside Australia.",
+    tableOfContents: [
+      { id: "the-fixture", label: "The fixture" },
+      { id: "familiar-city", label: "A familiar cricket city, a new league experience" },
+      { id: "commentary-lineup", label: "A strong commentary line-up" },
+      { id: "why-move-matters", label: "Why the move matters for the BBL" },
+      { id: "what-fans-watch", label: "What fans should watch" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-fixture">The fixture</h2>
+      <p>Melbourne Renegades are scheduled to face Perth Scorchers at the MA Chidambaram Stadium on Saturday, December 12. The match is listed to start at 2:40 PM IST and will open the 2026-27 BBL season.</p>
+      <h2 id="familiar-city">A familiar cricket city, a new league experience</h2>
+      <p>Chennai has a long history of hosting major cricket events and a passionate local audience. Bringing an Australian domestic T20 fixture to Chepauk gives Indian fans a chance to experience the BBL in person rather than only through overseas broadcasts.</p>
+      <h2 id="commentary-lineup">A strong commentary line-up</h2>
+      <p>The Tamil Nadu Cricket Association announced a panel featuring Ravi Shastri, Matthew Hayden, Ravichandran Ashwin and Brett Lee. The mix of Indian and Australian voices adds local familiarity and international experience to the broadcast.</p>
+      <h2 id="why-move-matters">Why the move matters for the BBL</h2>
+      <p>An overseas season opener can help the league reach new viewers, create commercial opportunities and strengthen cricket links between India and Australia. It is also a test of whether a domestic competition can build a live audience outside its traditional home base.</p>
+      <h2 id="what-fans-watch">What fans should watch</h2>
+      <p>Beyond the result, attention will be on the atmosphere at Chepauk, broadcast reach and how the two teams adapt to conditions. The match could become a reference point for future international expansion by domestic T20 leagues.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>India Today – BBL Chennai match and commentary panel: <a href="https://www.indiatoday.in/sports/cricket/story/bbl-chennai-match-ravi-shastri-commentary-3051885-2026-12-02" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+        <li>Melbourne Renegades – Official announcement of Chennai opener: <a href="https://www.melbournerenegades.com.au/news/4533148/renegades-to-host-bbl16-opener-in-chennai-india" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">melbournerenegades.com.au</a></li>
+        <li>Cricbuzz – BBL 2026-27 fixture listing: <a href="https://www.cricbuzz.com/cricket-series/12731/sat-12-dec-2026/matches" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared on 2 December 2026 from cited sources. Illustrative editorial image used for context.
+      </p>
+    `
+  },
+  {
+    slug: 'india-a-beat-pakistan-b-world-cup-snooker-2026',
+    title: "India-A Beat Pakistan-B 3–2 to Win World Cup of Snooker in Muscat",
+    shortTitle: "India-A Win World Cup of Snooker in Muscat",
+    metaTitle: "India-A Beat Pakistan-B 3–2 to Win World Cup of Snooker in Muscat",
+    metaDescription: "India-A defeated Pakistan-B 3–2 in the World Cup of Snooker final in Muscat. Aditya Mehta won the deciding frame to secure the title.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "30 November 2026",
+    isoDate: "2026-11-30T00:00:00+05:30",
+    author: "RAMJI247 Editorial & Sports Desk",
+    heroImage: '/images/blog/ramji247id-30-nov-2026.webp',
+    heroImageAlt: "Professional snooker table with red balls and cue under tournament lighting",
+    heroImageCaption: "India-A edged Pakistan-B 3–2 in Muscat, with Aditya Mehta delivering in the deciding frame.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "India-A featuring Pankaj Advani and Aditya Mehta defeated Pakistan-B 3–2 in Muscat, Oman, to win the World Cup of Snooker title, with Mehta sealing the deciding frame.",
+    tableOfContents: [
+      { id: "tense-final", label: "India-A win a tense final" },
+      { id: "aditya-mehta-delivers", label: "Aditya Mehta delivers when it matters" },
+      { id: "route-to-trophy", label: "The route to the trophy" },
+      { id: "final-result-glance", label: "Final result at a glance" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="tense-final">India-A win a tense final</h2>
+      <p>India-A defeated Pakistan-B 3–2 to win the World Cup of Snooker title in Muscat, Oman, on Sunday, November 29. The result was reported in Indian sports coverage on November 30.</p>
+      <p>The Indian team featured Pankaj Advani and Aditya Mehta, who held their nerve in a close final that went down to the deciding frame.</p>
+      <h2 id="aditya-mehta-delivers">Aditya Mehta delivers when it matters</h2>
+      <p>With the tie level, Aditya Mehta took responsibility in the deciding frame against Mubashir Raza. The Indian player produced the crucial finish to seal the championship.</p>
+      <p>The victory gave India-A a memorable result in a final that carried the extra pressure of a contest against Pakistan-B.</p>
+      <h2 id="route-to-trophy">The route to the trophy</h2>
+      <p>India-A also produced a strong run through the knockout rounds. They defeated Pakistan-A 3–1 in the semi-final before facing Pakistan-B in the title match.</p>
+      <p>Pakistan-B had reached the final after beating Iran-A 3–0, setting up a high-pressure meeting between the two sides.</p>
+      <h2 id="final-result-glance">Final result at a glance</h2>
+      <ul>
+        <li><strong>Final:</strong> India-A beat Pakistan-B 3–2.</li>
+        <li><strong>Venue:</strong> Muscat, Oman.</li>
+        <li><strong>Indian players:</strong> Pankaj Advani and Aditya Mehta.</li>
+        <li><strong>Deciding-frame contribution:</strong> Aditya Mehta.</li>
+        <li><strong>India-A semi-final:</strong> beat Pakistan-A 3–1.</li>
+      </ul>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>The win adds another significant moment to India's cue-sports story. It also shows the value of experience and composure when a team title comes down to one deciding frame.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Hindu – India-A edges Pakistan-B for World Cup of Snooker title, 30 November 2026: <a href="https://preppyq.in/wp-content/uploads/2026/11/th.th_delhi.30_11_2026.pdf#page=22" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">The Hindu (Delhi Edition)</a></li>
+        <li>Rediff – 30 November sports headlines: <a href="https://www.rediff.com/issues/301126hl.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">rediff.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared for publication dated 30 November 2026 using reports available on that date.
+      </p>
+    `
+  },
+  {
+    slug: 'gukesh-sindarov-game-5-world-championship-2026',
+    title: "Gukesh vs Sindarov Game 5: World Championship Stays Level at 2-2 — What to Watch Tonight",
+    shortTitle: "Gukesh vs Sindarov Game 5 Preview (2-2)",
+    metaTitle: "Gukesh vs Sindarov Game 5: World Championship Stays Level at 2-2 — What to Watch Tonight",
+    metaDescription: "Gukesh and Sindarov are tied 2-2 after four draws. Game 5 begins at 7:30 PM IST on November 29, with Sindarov playing White in Geneva.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "29 November 2026",
+    isoDate: "2026-11-29T00:00:00+05:30",
+    author: "RAMJI247 Editorial & Sports Desk",
+    heroImage: '/images/blog/ramji247id-com-29-nov-2026.webp',
+    heroImageAlt: "Two chess grandmasters concentrating over a tournament chessboard",
+    heroImageCaption: "Gukesh and Sindarov prepare for Game 5 with the 2026 World Championship match level at 2-2.",
+    heroImageWidth: 776,
+    heroImageHeight: 509,
+    summary: "D Gukesh and Javokhir Sindarov remain tied 2-2 after four consecutive draws in Geneva, heading into Game 5 on November 29 at 7:30 PM IST with Sindarov playing White.",
+    tableOfContents: [
+      { id: "four-games-no-leader", label: "Four games, still no leader" },
+      { id: "game-5-white", label: "Game 5: Sindarov has White" },
+      { id: "what-makes-interesting", label: "What makes this match interesting?" },
+      { id: "quick-match-tracker", label: "Quick match tracker" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="four-games-no-leader">Four games, still no leader</h2>
+      <p>The 2026 FIDE World Championship between India's D Gukesh and Uzbekistan's Javokhir Sindarov remains level at 2-2 after four consecutive draws.</p>
+      <p>Game 4 ended after 34 moves when the players reached a threefold repetition. Gukesh had White and produced an early opening surprise, but Sindarov defended accurately to secure the draw.</p>
+      <h2 id="game-5-white">Game 5: Sindarov has White</h2>
+      <p>The fifth game is scheduled for Sunday, November 29, at 3:00 PM Central European Time, which is 7:30 PM IST. Sindarov will play White, while Gukesh will have the black pieces.</p>
+      <p>With the score level, the first decisive result could change the momentum of the 14-game championship. Both players have shown strong preparation and careful decision-making in the opening rounds.</p>
+      <h2 id="what-makes-interesting">What makes this match interesting?</h2>
+      <p>The opening four games have followed different paths: Game 1 lasted 38 moves, Game 2 ended after 20, Game 3 went to 60 moves and Game 4 finished after 34.</p>
+      <p>That contrast shows how quickly the character of a world-title game can change. The key questions now are whether either player will take greater risks and whether opening preparation can create a lasting advantage.</p>
+      <h2 id="quick-match-tracker">Quick match tracker</h2>
+      <ul>
+        <li><strong>Players:</strong> D Gukesh vs Javokhir Sindarov.</li>
+        <li><strong>Current score:</strong> 2-2.</li>
+        <li><strong>Games completed:</strong> 4.</li>
+        <li><strong>Next:</strong> Game 5, Sunday 29 November.</li>
+        <li><strong>Start time:</strong> 3:00 PM CET / 7:30 PM IST.</li>
+        <li><strong>White:</strong> Javokhir Sindarov.</li>
+      </ul>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>The match is still wide open. Game 5 gives Sindarov the first move, but Gukesh will be looking for a chance to break the run of draws and take the first lead.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>FIDE official Games & Results page: <a href="https://worldchampionship.fide.com/games" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">worldchampionship.fide.com</a></li>
+        <li>FIDE official Game 4 report: <a href="https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">fide.com</a></li>
+        <li>Indian Express Game 4 report: <a href="https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-4-draw-preparation-world-championship-2026-10982594/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 29 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'dani-pedrosa-leaves-ktm-test-rider-role-2027',
+    title: "Dani Pedrosa to Leave KTM Test Rider Role After Eight Seasons: What His Work Changed",
+    shortTitle: "Dani Pedrosa to Leave KTM Test Rider Role",
+    metaTitle: "Dani Pedrosa to Leave KTM Test Rider Role After Eight Seasons: What His Work Changed",
+    metaDescription: "KTM confirmed Dani Pedrosa will leave his official test rider role from 2027 after eight seasons. Pol Espargaro will continue supporting the factory's test programme.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "28 November 2026",
+    isoDate: "2026-11-28T00:00:00+05:30",
+    author: "RAMJI247 Editorial & Sports Desk",
+    heroImage: '/images/blog/ramji247id-com-28-nov-2026.webp',
+    heroImageAlt: "MotoGP test rider working with a racing motorcycle in a pit garage",
+    heroImageCaption: "Dani Pedrosa's eight-season contribution to KTM's MotoGP development programme is coming to an end.",
+    heroImageWidth: 766,
+    heroImageHeight: 519,
+    summary: "Red Bull KTM Factory Racing confirmed that MotoGP Hall of Famer Dani Pedrosa will conclude his eight-season tenure as official test rider from the 2027 season, with Pol Espargaro continuing the test programme.",
+    tableOfContents: [
+      { id: "pedrosa-ktm-end", label: "Pedrosa's KTM chapter comes to an end" },
+      { id: "lasting-impact", label: "A development role with a lasting impact" },
+      { id: "who-continues", label: "Who continues the testing work?" },
+      { id: "quick-facts", label: "Quick facts" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="pedrosa-ktm-end">Pedrosa's KTM chapter comes to an end</h2>
+      <p>Red Bull KTM Factory Racing has confirmed that Dani Pedrosa will leave his role as official test rider from the 2027 season. The announcement on November 28 ends an eight-year partnership between the MotoGP Hall of Famer and the factory.</p>
+      <p>Pedrosa joined KTM after stepping away from full-time racing in 2018 and became an important part of the development programme behind the RC16.</p>
+      <h2 id="lasting-impact">A development role with a lasting impact</h2>
+      <p>Pedrosa won 31 premier-class Grands Prix and finished runner-up in the MotoGP world championship three times. At KTM, his work focused on testing and refining the RC16, helping the project progress to its first MotoGP victory in 2020 and further wins in later seasons.</p>
+      <p>He also made several wildcard appearances for KTM, showing that his speed remained competitive even after retiring from a full-time race seat.</p>
+      <h2 id="who-continues">Who continues the testing work?</h2>
+      <p>KTM has confirmed that Pol Espargaro will continue to contribute to the factory's testing programme. The team praised Pedrosa's technical feedback, experience and role in helping develop the bike.</p>
+      <p>Test riders rarely receive the same attention as race winners, but their work can influence braking, handling, tyre behaviour and the direction of a machine's development.</p>
+      <h2 id="quick-facts">Quick facts</h2>
+      <p>Rider: Dani Pedrosa. Role: Red Bull KTM official test rider. Departure: From the 2027 season. Time with KTM: Eight seasons. MotoGP wins: 31 premier-class Grands Prix. Continuing KTM test rider: Pol Espargaro.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Pedrosa's exit is a significant change behind the scenes at KTM. His influence was measured not only in race results, but also in the development work that helped shape the RC16 into a competitive MotoGP machine.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>MotoGP official news page, 28 November 2026: <a href="https://www.motogp.com/en/news" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">motogp.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 28 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'gukesh-vs-sindarov-world-championship-game-3-preview-2026',
+    title: "Gukesh vs Sindarov: World Championship Still Level at 1-1 as Game 3 Arrives",
+    shortTitle: "Gukesh vs Sindarov Game 3 Preview (1-1)",
+    metaTitle: "Gukesh vs Sindarov: World Championship Still Level at 1-1 as Game 3 Arrives",
+    metaDescription: "Two draws have left Gukesh and Sindarov level at 1-1. Game 3 is scheduled for November 26, with Sindarov playing White in Geneva.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "26 November 2026",
+    isoDate: "2026-11-26T00:00:00+05:30",
+    author: "RAMJI247 Editorial & Sports Desk",
+    heroImage: '/images/blog/ramji247id-com-26-nov-2026.webp',
+    heroImageAlt: "Two chess grandmasters concentrating over a tournament chessboard",
+    heroImageCaption: "Gukesh and Sindarov return to the board with their 14-game world title match level at 1-1.",
+    heroImageWidth: 847,
+    heroImageHeight: 476,
+    summary: "After a 20-move draw in Game 2 left the 2026 FIDE World Championship tied 1-1 in Geneva, Javokhir Sindarov takes the White pieces for Game 3 on November 26 against defending champion D Gukesh.",
+    tableOfContents: [
+      { id: "two-games-two-draws", label: "Two games, two draws, no early leader" },
+      { id: "why-short-game-matters", label: "Why the short second game matters" },
+      { id: "game-3-white", label: "Game 3: Sindarov has White" },
+      { id: "championship-format", label: "The championship format" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="two-games-two-draws">Two games, two draws, no early leader</h2>
+      <p>The 2026 FIDE World Championship between India's D Gukesh and Uzbekistan's Javokhir Sindarov remains level at 1-1 after the first two classical games in Geneva.</p>
+      <p>Game 2 ended in a draw after only 20 moves. Gukesh, playing White, chose the London System, but Sindarov neutralised the position and the players repeated moves.</p>
+      <h2 id="why-short-game-matters">Why the short second game matters</h2>
+      <p>The quick draw was a contrast to the opening game, which lasted 38 moves. It showed how carefully both players are approaching the early stages of a 14-game match.</p>
+      <p>Gukesh spent significant time thinking during the second game, while Sindarov appeared well prepared for the London System.</p>
+      <h2 id="game-3-white">Game 3: Sindarov has White</h2>
+      <p>The third game is scheduled for Thursday, November 26, at 3:00 PM Central European Time, which is 7:30 PM IST. Sindarov will have the White pieces, giving him the first move.</p>
+      <p>The challenger will look for a way to put pressure on the defending champion, while Gukesh will aim to stay solid with Black and avoid falling behind on the clock.</p>
+      <h2 id="championship-format">The championship format</h2>
+      <p>The match is scheduled for 14 classical games. The first player to reach 7.5 points wins the title; if the score is tied after the classical games, a tiebreak will decide the champion.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>The scoreboard is level, but the clock and opening preparation have already become talking points. Game 3 could offer the first real chance for either player to take the lead.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>FIDE official championship overview and live schedule: <a href="https://worldchampionship.fide.com/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">worldchampionship.fide.com</a></li>
+        <li>FIDE official Game 2 report: <a href="https://www.fide.com/salesforce-fide-world-championship-match-gukesh-and-sindarov-size-each-other-up/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">fide.com</a></li>
+        <li>The Tribune – match level at 1-1: <a href="https://www.tribuneindia.com/news/sports/gukesh-sindarov-play-out-second-draw-in-world-chess-championship-match-tied-1-1/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">tribuneindia.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared using the sources listed and information available on 26 November 2026.
+      </p>
+    `
+  },
   {
     slug: 'india-vs-japan-womens-asian-champions-trophy-2026-preview',
     title: "India vs Japan Women's Asian Champions Trophy: Final League Match Could Shape the Semi-Finals",
@@ -231,7 +500,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/account-security-shield-architecture.svg" alt="Multi-Layer Account Security Architecture" style="width: 100%; max-width: 820px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/account-security-shield-architecture.svg" alt="Multi-Layer Account Security Architecture" style="width: 100%; max-width: 820px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <h2 id="phishing-detection">3. Identifying Phishing Clones &amp; Rogue Telegram Channels</h2>
@@ -240,7 +509,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/phishing-vs-verified-platform-checklist.svg" alt="Phishing vs Authentic Platform Checklist" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/phishing-vs-verified-platform-checklist.svg" alt="Phishing vs Authentic Platform Checklist" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <p>Always verify these three primary authenticity anchors before inputting credentials:</p>
@@ -282,7 +551,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/incident-response-workflow.svg" alt="Emergency Account Lockdown Protocol" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/incident-response-workflow.svg" alt="Emergency Account Lockdown Protocol" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <ol>
@@ -348,7 +617,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/kyc-verification-lifecycle.svg" alt="Player KYC Verification Pipeline" style="width: 100%; max-width: 820px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/kyc-verification-lifecycle.svg" alt="Player KYC Verification Pipeline" style="width: 100%; max-width: 820px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <h2 id="anti-fraud-safeguards">2. Combating Multi-Accounting &amp; Fraud Syndicates</h2>
@@ -389,7 +658,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/verification-speed-vs-withdrawal-chart.svg" alt="Withdrawal Speed Comparison Verified vs Unverified" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/verification-speed-vs-withdrawal-chart.svg" alt="Withdrawal Speed Comparison Verified vs Unverified" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <p>
@@ -402,7 +671,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
       </p>
 
       <div style="margin: 30px 0; text-align: center;">
-        <img src="/images/blog/aes256-data-protection-infographic.svg" alt="Cryptographic Data Protection Architecture" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" />
+        <img src="/images/blog/aes256-data-protection-infographic.svg" alt="Cryptographic Data Protection Architecture" style="width: 100%; max-width: 760px; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);" width="800" height="450" loading="lazy" decoding="async" />
       </div>
 
       <ul>

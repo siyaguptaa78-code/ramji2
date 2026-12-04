@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Terms of Service & User Guidelines",
+  title: "Terms and Conditions",
   description: "Read the official terms of service, informational scope, user eligibility, and governance standards for RAMJI247.",
   keywords: ["RAMJI247 terms","cricket id terms of service"],
   alternates: {
     canonical: "https://www.ramji247id.com/terms",
   },
   openGraph: {
-    title: "Terms of Service & User Guidelines | RAMJI247",
+    title: "Terms and Conditions | RAMJI247",
     description: "Read the official terms of service, informational scope, user eligibility, and governance standards for RAMJI247.",
     url: "https://www.ramji247id.com/terms",
     siteName: "RAMJI247",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Terms of Service & User Guidelines | RAMJI247",
+    title: "Terms and Conditions | RAMJI247",
     description: "Read the official terms of service, informational scope, user eligibility, and governance standards for RAMJI247.",
     images: ['/images/logo.png'],
   },
