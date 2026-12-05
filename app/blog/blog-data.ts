@@ -22,6 +22,113 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-women-depart-south-africa-tour-december-2026',
+    title: "India Women Depart for South Africa: Seven-Match Tour Begins on December 9",
+    shortTitle: "India Women Depart for South Africa Tour",
+    metaTitle: "India Women Depart for South Africa: Seven-Match Tour Begins on December 9",
+    metaDescription: "Smriti Mandhana’s India Women have travelled to South Africa for a seven-match tour featuring one Test, three ODIs and three T20Is.",
+    category: "Daily Sports Brief",
+    readTime: "2–3 Min Read",
+    publishedDate: "4 December 2026",
+    isoDate: "2026-12-04T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-04-dec-2026.webp',
+    heroImageAlt: "Illustrative women’s cricket team travelling together for an international tour",
+    heroImageCaption: "India Women have started their overseas journey ahead of a packed multi-format tour.",
+    heroImageWidth: 429,
+    heroImageHeight: 724,
+    summary: "India Women have begun their multi-format tour of South Africa under captain Smriti Mandhana, opening with a one-off Test in Gqeberha on 9 December followed by three ODIs and three T20Is.",
+    tableOfContents: [
+      { id: "story-20s", label: "The story in 20 seconds" },
+      { id: "full-format-challenge", label: "A full-format challenge" },
+      { id: "jemimah-returns", label: "Jemimah Rodrigues returns" },
+      { id: "why-trip-matters", label: "Why the trip matters" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-20s">The story in 20 seconds</h2>
+      <p>India Women have begun their journey to South Africa for a demanding multi-format assignment. The tour starts with a one-off Test on 9 December and continues with three ODIs and three T20Is.</p>
+      <ul>
+        <li>Smriti Mandhana will captain India across all three formats.</li>
+        <li>The Test is scheduled for 9–12 December in Gqeberha.</li>
+        <li>The three ODIs will be played on 16, 19 and 22 December.</li>
+        <li>The T20I series runs from 26 to 30 December.</li>
+      </ul>
+      <h2 id="full-format-challenge">A full-format challenge</h2>
+      <p>The itinerary will test the squad’s ability to adapt. Test cricket demands patience and discipline, while the limited-overs matches require quick decision-making and flexible roles.</p>
+      <h2 id="jemimah-returns">Jemimah Rodrigues returns</h2>
+      <p>Jemimah is back in the squads after recovering from a hamstring injury. Her return adds experience and another batting option for the tour.</p>
+      <h2 id="why-trip-matters">Why the trip matters</h2>
+      <p>South African conditions offer a valuable test of technique, movement and adaptability. The team will get competitive exposure across all three formats in one overseas assignment.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>The first match is only days away. India’s challenge will be to carry consistency from the opening Test into the white-ball legs.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC – India name squads for South Africa tour: <a href="https://www.icc-cricket.com/news/india-name-squads-for-multi-format-tour-of-south-africa?appview=true" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">icc-cricket.com</a></li>
+        <li>India Today – India Women depart for South Africa: <a href="https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-squad-announcement-live-updates-t20i-odi-bcci-3053676-2026-12-04" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+        <li>Cricbuzz – India Women tour schedule: <a href="https://www.cricbuzz.com/cricket-series/11784/india-women-tour-of-south-africa-2026/matches" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Image note: AI-generated illustrative visual, not a documentary photograph of the named players or match. Prepared on 4 December 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'smriti-mandhana-india-women-workload-south-africa-wpl-champions-trophy',
+    title: "Smriti Mandhana’s Busy Two Months: India Plan Workload Management Before Champions Trophy",
+    shortTitle: "Smriti Mandhana on India Women Workload Plan",
+    metaTitle: "Smriti Mandhana’s Busy Two Months: India Plan Workload Management Before Champions Trophy",
+    metaDescription: "India women face a packed run of South Africa matches, WPL and the Women's Champions Trophy. Smriti Mandhana says player workload will be monitored.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "3 December 2026",
+    isoDate: "2026-12-03T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-03-dec-2026.webp',
+    heroImageAlt: "India women's cricket captain Smriti Mandhana at an international cricket event",
+    heroImageCaption: "Illustrative photograph of a women’s batter preparing at the crease.",
+    heroImageWidth: 847,
+    heroImageHeight: 476,
+    summary: "Ahead of an all-format tour of South Africa, the WPL, and the Women’s Champions Trophy, India captain Smriti Mandhana underlined workload management—especially for bowlers—with just five or six days between the WPL and India’s opening Champions Trophy match.",
+    tableOfContents: [
+      { id: "quick-read", label: "Quick read" },
+      { id: "packed-calendar", label: "A packed calendar is coming" },
+      { id: "bowlers-planning", label: "Bowlers need careful planning" },
+      { id: "leadership-test", label: "A major leadership test" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="quick-read">Quick read</h2>
+      <ul>
+        <li>India women have an all-format tour of South Africa ahead.</li>
+        <li>The WPL and Women’s Champions Trophy follow in a tight window.</li>
+        <li>Only five or six days separate the WPL from India’s first Champions Trophy match.</li>
+        <li>Workload monitoring, especially for bowlers, is a key focus.</li>
+      </ul>
+      <h2 id="packed-calendar">A packed calendar is coming</h2>
+      <p>India women’s captain Smriti Mandhana has highlighted player workload as an important issue ahead of a demanding two-month stretch. The schedule includes an all-format tour of South Africa, the Women’s Premier League and the Women’s Champions Trophy.</p>
+      <p>The tight turnaround is the biggest concern. Mandhana said there could be only five or six days between the end of the WPL and India’s first Champions Trophy match.</p>
+      <h2 id="bowlers-planning">Bowlers need careful planning</h2>
+      <p>Mandhana said the team has discussed monitoring workloads during the busy period, with particular attention to bowlers and their training schedules.</p>
+      <p>Managing players across international cricket and franchise tournaments is not simple. National-team planning needs communication and careful recovery management.</p>
+      <h2 id="leadership-test">A major leadership test</h2>
+      <p>The Champions Trophy will be an important assignment for Mandhana as India’s all-format captain. She said her focus is serving the team, making the right decisions for players and competing for the title.</p>
+      <p>The key storyline is whether India can keep leading players fresh and healthy through a demanding run of cricket.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – Mandhana on workload and India's schedule, 2 December 2026: <a href="https://indianexpress.com/article/sports/cricket/smriti-mandhana-workload-india-hectic-schedule-champions-trophy-10988925/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Independent factual sports reporting prepared on 3 December 2026.
+      </p>
+    `
+  },
+  {
     slug: 'big-bash-league-chennai-opener-december-12-2026',
     title: "Big Bash League's Chennai Opener: Why the Historic India Fixture Matters",
     shortTitle: "Big Bash League's Historic Chennai Opener",
