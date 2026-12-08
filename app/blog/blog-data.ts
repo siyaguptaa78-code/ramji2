@@ -22,6 +22,254 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-sri-lanka-odi-t20i-squads-2026-gill-iyer',
+    title: "India’s Sri Lanka Series Squads: Gill to Lead ODIs, Iyer Gets T20I Captaincy",
+    shortTitle: "India’s Sri Lanka Series Squads: Gill to Lead ODIs, Iyer",
+    metaTitle: "India Squad for Sri Lanka Series 2026: Gill and Iyer to Lead",
+    metaDescription: "India have named separate ODI and T20I squads for Sri Lanka. Shubman Gill leads the ODIs, Shreyas Iyer captains T20Is, and Bumrah returns.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "7 December 2026",
+    isoDate: "2026-12-07T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-07-dec-2026.webp',
+    heroImageAlt: "Indian cricket team representatives at a squad announcement event; illustrative editorial image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "Bumrah and Jadeja return to the ODI group, while Prabhsimran Singh and Shahbaz Ahmed earn T20I places.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-big-captaincy-calls", label: "The Big Captaincy Calls" },
+      { id: "who-is-back-in-the-picture", label: "Who Is Back in the Picture?" },
+      { id: "new-names-and-talking-points", label: "New Names and Talking Points" },
+      { id: "why-this-series-matters", label: "Why This Series Matters" },
+      { id: "what-to-watch-next", label: "What to Watch Next" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India’s next white-ball assignment is set, and the squad announcement has given fans plenty to discuss. The selectors have named separate ODI and T20I teams for the home series against Sri Lanka, with three matches in each format. The series is also part of India’s preparation for the 2027 Men’s Cricket World Cup.</p>
+      <h2 id="the-big-captaincy-calls">The Big Captaincy Calls</h2>
+      <ul>
+        <li>Shubman Gill will captain the ODI side, with KL Rahul named vice-captain.</li>
+        <li>Shreyas Iyer will lead the T20I team.</li>
+        <li>The schedule features three ODIs followed by three T20Is.</li>
+      </ul>
+      <h2 id="who-is-back-in-the-picture">Who Is Back in the Picture?</h2>
+      <ul>
+        <li>Jasprit Bumrah returns to the ODI squad after being rested for the New Zealand tour.</li>
+        <li>Ravindra Jadeja is back in the 50-over group, while Axar Patel is the notable omission.</li>
+        <li>Mohammed Siraj has been named in the T20I squad.</li>
+      </ul>
+      <h2 id="new-names-and-talking-points">New Names and Talking Points</h2>
+      <p>Prabhsimran Singh and Shahbaz Ahmed have earned places in the T20I squad. Sanju Samson is not included in that group. These decisions will naturally attract debate, but the best measure will be how the selected players perform when the series begins.</p>
+      <h2 id="why-this-series-matters">Why This Series Matters</h2>
+      <p>With the 2027 World Cup approaching, every ODI gives the team another chance to test combinations and roles. The T20I games offer a separate opportunity to build depth and assess options in the shortest international format.</p>
+      <h2 id="what-to-watch-next">What to Watch Next</h2>
+      <p>Keep an eye on workload management, the top-order combinations and how the returning players fit into the plans. Squad selection is only the first chapter; performances in the middle will decide the bigger story.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>ODI captain: Shubman Gill</li>
+        <li>T20I captain: Shreyas Iyer</li>
+        <li>ODI returns: Jasprit Bumrah and Ravindra Jadeja</li>
+        <li>T20I inclusions: Prabhsimran Singh and Shahbaz Ahmed</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC – India announce white-ball squads for Sri Lanka series, 4 December 2026: <a href="https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series?appview=true" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">icc-cricket.com</a></li>
+        <li>India Today – India squad announcement for Sri Lanka series Squad details are based on the announcement published on 4 December 2026. Match dates and final playing XIs should be checked against the official schedule closer to the series.: <a href="https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-squad-announcement-live-updates-t20i-odi-bcci-3053676-2026-12-04" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This article is a concise sports-news explainer. Update it only when a verified official result or new development is available.
+      </p>
+    `
+  },
+  {
+    slug: 'verstappen-wins-abu-dhabi-grand-prix-2026',
+    title: "Verstappen Wins Abu Dhabi Thriller with Late Pass on Piastri in F1 Season Finale",
+    shortTitle: "Verstappen Wins Abu Dhabi Thriller with Late Pass on",
+    metaTitle: "Verstappen Wins 2026 Abu Dhabi Grand Prix After Late Piastri Pass",
+    metaDescription: "Max Verstappen passed Oscar Piastri on the penultimate lap to win the 2026 Abu Dhabi GP, his fifth victory of the Formula 1 season.",
+    category: "Motorsport",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-06-dec-2026-b.webp',
+    heroImageAlt: "Formula-style racing cars battling under floodlights at a Grand Prix circuit; illustrative motorsport image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "A penultimate-lap move sealed Max Verstappen’s fifth win of 2026 and his sixth Abu Dhabi victory. The finale also shaped the constructors’ standings.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-race-in-quick-numbers", label: "The Race in Quick Numbers" },
+      { id: "the-move-that-decided-it", label: "The Move That Decided IT" },
+      { id: "a-sixth-abu-dhabi-win", label: "A Sixth Abu Dhabi Win" },
+      { id: "constructors-battle-also-had-a-twist", label: "Constructors’ Battle Also Had A Twist" },
+      { id: "the-season-finale-takeaway", label: "The Season Finale Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The Formula 1 season finale delivered a late-race twist. Max Verstappen passed Oscar Piastri on the penultimate lap to win the 2026 Abu Dhabi Grand Prix on December 6, giving Red Bull-Ford a dramatic finish to the season.</p>
+      <h2 id="the-race-in-quick-numbers">The Race in Quick Numbers</h2>
+      <ul>
+        <li>Winner: Max Verstappen, Red Bull-Ford.</li>
+        <li>Runner-up: Oscar Piastri, McLaren-Mercedes, 1.672 seconds behind.</li>
+        <li>Third: Kimi Antonelli, Mercedes.</li>
+        <li>Verstappen’s 2026 tally: five race wins; his 76th career Grand Prix victory.</li>
+      </ul>
+      <h2 id="the-move-that-decided-it">The Move That Decided IT</h2>
+      <p>Verstappen started fourth and worked his way into contention. The decisive pass came at Turn 9 on the penultimate lap, when he moved ahead of Piastri and held the advantage to the finish. He completed the 58-lap race in 1:27:36.635.</p>
+      <h2 id="a-sixth-abu-dhabi-win">A Sixth Abu Dhabi Win</h2>
+      <p>The result was Verstappen’s sixth victory at Yas Marina and his 141st Grand Prix podium. It added another milestone to his record at the circuit and gave him a strong finish to the 2026 campaign.</p>
+      <h2 id="constructors-battle-also-had-a-twist">Constructors’ Battle Also Had A Twist</h2>
+      <p>McLaren finished third in the constructors’ championship by a single point on the road, according to the race report. Lando Norris regained fourth from George Russell on the final lap, adding another late change to the order.</p>
+      <h2 id="the-season-finale-takeaway">The Season Finale Takeaway</h2>
+      <p>The Abu Dhabi race showed how strategy and timing can matter as much as outright pace. Verstappen’s late move turned a close contest into a memorable final result.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Winner: Max Verstappen</li>
+        <li>Runner-up: Oscar Piastri</li>
+        <li>Winning margin: 1.672 seconds</li>
+        <li>Verstappen: 5 wins in 2026, 76 career wins</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Motorsport.com – F1 Abu Dhabi GP: Verstappen beats Piastri to victory: <a href="https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">motorsport.com</a></li>
+        <li>Grandprix.com – Abu Dhabi GP 2026 race notes: <a href="https://www.grandprix.com/races/abu-dhabi-gp-2026-race-notes.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">grandprix.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Race result and timing details are based on reports published on December 6, 2026. The image is an illustrative motorsport scene, not an official race photograph. Editorial note: Written for sports news and general information. Verify live or changing scores against the linked official source before updating the article.
+      </p>
+    `
+  },
+  {
+    slug: 'icc-cricket-playing-condition-changes-october-2026-explained',
+    title: "Cricket’s 2026 Rule Changes: Five Penalty Runs for Repeated Time-Wasting and a New Day-Test Option",
+    shortTitle: "Cricket’s 2026 Rule Changes: Five Penalty Runs for",
+    metaTitle: "ICC Cricket Rule Changes 2026 Explained: Time-Wasting, Pink Ball & Run-Outs | Ramji247 ID",
+    metaDescription: "The ICC’s October 2026 playing conditions bring changes to batter time-wasting, pink-ball daytime Tests, run-outs and overthrows. Here is a quick fan-friendly guide.",
+    category: "ICC Update",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-06-dec-2026-a.webp',
+    heroImageAlt: "Cricket’s 2026 Rule Changes: Five Penalty Runs for Repeated Time-Wasting and a New Day-Test Option — illustrative cricket editorial image.",
+    heroImageCaption: "Illustrative AI-generated editorial image; not a documentary photograph of the match or players.",
+    heroImageWidth: 700,
+    heroImageHeight: 195,
+    summary: "The ICC’s updated playing conditions took effect for international series starting on 1 October. Here are the changes fans should know—without the rulebook language.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "1-batter-time-wasting-can-cost-five-runs", label: "1. Batter Time-wasting Can Cost Five Runs" },
+      { id: "2-pink-balls-may-be-used-in-daytime-tests", label: "2. Pink Balls May Be Used in Daytime Tests" },
+      { id: "3-the-last-over-of-the-day-can-continue-after-a-", label: "3. the Last Over of the Day Can Continue After A Wicket" },
+      { id: "4-run-out-control-is-clearer", label: "4. Run-out Control Is Clearer" },
+      { id: "5-overthrow-and-misfield-are-distinguished", label: "5. Overthrow and Misfield Are Distinguished" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>A close finish can turn on a tiny detail: a batter not ready, a disputed run-out or confusion over whether the ball is still live. The ICC’s updated playing conditions aim to make several of those moments clearer.</p>
+      <h2 id="1-batter-time-wasting-can-cost-five-runs">1. Batter Time-wasting Can Cost Five Runs</h2>
+      <p>In men’s international cricket, a batter who is not ready within the prescribed time receives a warning for the first offence and a final warning for the second. A third and each later offence brings five penalty runs for the fielding side.</p>
+      <h2 id="2-pink-balls-may-be-used-in-daytime-tests">2. Pink Balls May Be Used in Daytime Tests</h2>
+      <p>The ICC has introduced a trial allowing teams to agree to use a pink ball in a daytime Test to reduce lost play because of bad light. The agreement must be made before the match starts and cannot be changed once play begins.</p>
+      <h2 id="3-the-last-over-of-the-day-can-continue-after-a-">3. the Last Over of the Day Can Continue After A Wicket</h2>
+      <p>If the final over is unfinished when a wicket falls, play does not automatically stop. If conditions are suitable, the remaining balls can still be bowled that day.</p>
+      <h2 id="4-run-out-control-is-clearer">4. Run-out Control Is Clearer</h2>
+      <p>When a fielder breaks the wicket with a hand or arm while holding the ball, the ball must be under complete control. Simply touching it while dislodging the bails is not enough.</p>
+      <h2 id="5-overthrow-and-misfield-are-distinguished">5. Overthrow and Misfield Are Distinguished</h2>
+      <p>The updated wording clarifies that an overthrow involves an attempt to direct the ball towards the stumps to prevent runs or effect a run-out. A misfield on its own is not an overthrow.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>The changes apply to international series starting on or after 1 October 2026.</li>
+        <li>Repeated batter time-wasting can result in five penalty runs.</li>
+        <li>Pink-ball daytime Tests are an option only by agreement before the match.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC – New ICC Playing Conditions Bring Key Changes Across Formats, 1 October 2026: <a href="https://www.icc-cricket.com/media-releases/new-icc-playing-conditions-bring-key-changes-across-formats" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">icc-cricket.com</a></li>
+        <li>MCC – Clarification on breaking the wicket for a run-out, 8 October 2026 format-specific ICC document when checking a disputed decision.: <a href="https://www.lords.org/lords/news-stories/mcc-clarifies-law-relating-to-breaking-the-wicket-for-a-run-out" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">lords.org</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        This is a plain-language summary, not a replacement for the official Playing Conditions. Apply the relevant Editorial standard: This article is written as a concise sports-news explainer.
+      </p>
+    `
+  },
+  {
+    slug: 'digital-arrest-scam-not-real-legal-process-india-cyber-safety',
+    title: "‘Digital Arrest’ Is Not a Real Legal Process: What India’s Cyber Police Want Every Phone User to Know",
+    shortTitle: "‘Digital Arrest’ Is Not a Real Legal Process: What",
+    metaTitle: "‘Digital Arrest’ Is Not a Real Legal Process: What India’s Cyber Police Want Every Phone User to Know",
+    metaDescription: "An official CRPF cyber-awareness bulletin warns about scammers impersonating police and agencies on video calls. Here are the warning signs and safe steps.",
+    category: "Digital Safety — Official Advisory",
+    readTime: '3 Min Read',
+    publishedDate: "5 December 2026",
+    isoDate: "2026-12-05T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-05-dec-2026.webp',
+    heroImageAlt: "Official Cyber Police UP public-awareness poster listing warning signs and safety steps for digital-arrest scams.",
+    heroImageCaption: "Cyber Police UP public-awareness poster distributed through its official social channel. Confirm reuse permission and retain attribution.",
+    heroImageWidth: 1200,
+    heroImageHeight: 1200,
+    summary: "An official CRPF cyber-awareness bulletin warns about scammers impersonating police and agencies on video calls. Here are the warning signs and safe steps.",
+    tableOfContents: [
+      { id: "the-story", label: "The story" },
+      { id: "the-main-points", label: "The main points" },
+      { id: "how-the-pressure-tactic-works", label: "How the pressure tactic works" },
+      { id: "what-to-do-if-such-a-call-arrives", label: "What to do if such a call arrives" },
+      { id: "if-money-has-already-been-transferred", label: "If money has already been transferred" },
+      { id: "the-takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The story</h2>
+      <p>Imagine receiving a video call from someone claiming to be a police officer. They say your Aadhaar is linked to a crime, a parcel is illegal or your bank account is under investigation. Then comes the threat: stay on the call, follow instructions and pay to avoid arrest.</p>
+      <p>The CRPF’s October 2026 Cyber Byte bulletin describes this pattern as a digital-arrest scam. Its central message is simple: there is no such thing as a legal arrest carried out over a video call.</p>
+      <h2 id="the-main-points">The main points</h2>
+      <ul>
+        <li>Scammers may impersonate police, CBI, Customs or Enforcement Directorate officials.</li>
+        <li>They use fear, fake documents and prolonged video calls to isolate victims.</li>
+        <li>The CRPF bulletin says law-enforcement agencies do not demand money to settle a case.</li>
+        <li>Do not share OTPs, banking details or passwords.</li>
+        <li>Report suspected cyber financial fraud through 1930 or cybercrime.gov.in.</li>
+      </ul>
+      <h2 id="how-the-pressure-tactic-works">How the pressure tactic works</h2>
+      <p>The fraudster tries to make the call feel like an official procedure. A fake uniform, ID card, video background or document may be used to create authority. The victim is pushed to act quickly and discouraged from contacting family or verifying the claim.</p>
+      <h2 id="what-to-do-if-such-a-call-arrives">What to do if such a call arrives</h2>
+      <p>Disconnect. Do not transfer money or install screen-sharing apps at the caller’s request. Contact the named agency through a phone number found independently on its official website. Tell a trusted family member what happened.</p>
+      <h2 id="if-money-has-already-been-transferred">If money has already been transferred</h2>
+      <p>Call your bank immediately and report the transaction. Dial 1930 as quickly as possible and file a report on the National Cyber Crime Reporting Portal. Preserve call logs, messages, account details and transaction references.</p>
+      <h2 id="the-takeaway">The takeaway</h2>
+      <p>The most effective defence is to interrupt the pressure. A real official process can be independently verified; a caller demanding secrecy, immediate payment or control of your phone should be treated as a serious warning sign.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>CRPF – Cyber Byte, October 2026, National Cyber Security Awareness Month special edition: <a href="https://crpf.mha.gov.in/Upload/MediaGallery/SPL_EDITION_CYBERBYTE_OCTOBER_2026_ENGLISH.pdf" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">crpf.mha.gov.in</a></li>
+        <li>Cyber Police UP – Digital Arrest Scam Safety Tips poster: <a href="https://x.com/cyberpolice_up" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">x.com</a></li>
+        <li>National Cyber Crime Reporting Portal: <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">cybercrime.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        This is public safety information based on an official CRPF awareness bulletin. The linked poster is a government cyber-police advisory; verify permission/attribution requirements before republication.
+      </p>
+    `
+  },
+  {
     slug: 'india-women-depart-south-africa-tour-december-2026',
     title: "India Women Depart for South Africa: Seven-Match Tour Begins on December 9",
     shortTitle: "India Women Depart for South Africa Tour",
