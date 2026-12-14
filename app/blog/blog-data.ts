@@ -22,6 +22,63 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-vs-sri-lanka-1st-odi-december-2026-key-questions',
+    title: "India vs Sri Lanka: 3 Big Questions as the ODI World Cup Build-Up Intensifies",
+    shortTitle: "India vs Sri Lanka: 3 Big Questions as the ODI World Cup",
+    metaTitle: "India vs Sri Lanka 1st ODI: 3 Key Questions in World Cup Build-Up",
+    metaDescription: "India face Sri Lanka in the first ODI in Visakhapatnam on December 13. Read the key selection debates, schedule and World Cup build-up talking points.",
+    category: "International Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "13 December 2026",
+    isoDate: "2026-12-13T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-13-dec-2026.webp',
+    heroImageAlt: "Cricketer playing an attacking shot during an international ODI under stadium lights; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated cricket image; not a photograph of the specific match.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "The first ODI in Visakhapatnam is more than a series opener. India’s batting order, middle-over balance and World Cup planning are all under the spotlight.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "1-the-no-4-debate-has-a-new-twist", label: "1. the No. 4 Debate Has A New Twist" },
+      { id: "2-experience-at-the-top", label: "2. Experience at the Top" },
+      { id: "3-the-series-roadmap", label: "3. the Series Roadmap" },
+      { id: "what-to-watch", label: "What to Watch" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India and Sri Lanka begin their three-match ODI series in Visakhapatnam on December 13. The opening match was moved from Delhi after a request from the DDCA, with potential weather disruption and proposed stadium renovation work cited by the BCCI. With the next ODI World Cup cycle approaching, every bilateral game carries selection value.</p>
+      <h2 id="1-the-no-4-debate-has-a-new-twist">1. the No. 4 Debate Has A New Twist</h2>
+      <p>Ishan Kishan has been selected ahead of Shreyas Iyer at No. 4 for the opening match, a decision that has drawn attention because Iyer had been an important part of India’s middle order. The choice puts a spotlight on flexibility, left-right combinations and how India want to shape their top six.</p>
+      <h2 id="2-experience-at-the-top">2. Experience at the Top</h2>
+      <p>Rohit Sharma and Virat Kohli remain major talking points whenever India play an ODI at home. Their experience can set the tempo, but the team management will also be watching how the batting unit adapts to different phases and match situations.</p>
+      <h2 id="3-the-series-roadmap">3. the Series Roadmap</h2>
+      <p>The BCCI schedule lists the second ODI for Bengaluru on December 16 and the third for Ahmedabad on December 19. The teams then move into a three-match T20I series beginning in Rajkot on December 22.</p>
+      <h2 id="what-to-watch">What to Watch</h2>
+      <p>Rather than judging the series only by one big score, watch the middle-order roles, bowling combinations and how India manage the final overs. Those details often reveal more about a team&#x27;s direction than a headline result.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>1st ODI: 13 December, Visakhapatnam</li>
+        <li>2nd ODI: 16 December, Bengaluru</li>
+        <li>3rd ODI: 19 December, Ahmedabad</li>
+        <li>Ishan Kishan selected at No. 4 for the opener</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – First ODI between India and Sri Lanka shifted to Visakhapatnam, 5 November 2026: <a href="https://www.bcci.tv/news/article/first-odi-between-india-and-sri-lanka-shifted-from-delhi-to-visakhapatnam" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">bcci.tv</a></li>
+        <li>The Indian Express – India vs Sri Lanka 1st ODI live coverage, 13 December 2026: <a href="https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-live-score-1st-odi-rohit-sharma-virat-kohli-visakhapatnam-11003646/lite/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+        <li>India Today – India vs Sri Lanka 1st ODI updates, 13 December 2026 This article focuses on confirmed fixture and team-selection reporting available on 13 December. It does not state a final match result because the match was in progress at the time of preparation.: <a href="https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-odi-live-score-updates-kohli-rohit-gautam-gambhir-3060212-2026-12-13" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 13 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'india-sri-lanka-odi-t20i-squads-2026-gill-iyer',
     title: "India’s Sri Lanka Series Squads: Gill to Lead ODIs, Iyer Gets T20I Captaincy",
     shortTitle: "India’s Sri Lanka Series Squads: Gill to Lead ODIs, Iyer",
