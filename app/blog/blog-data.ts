@@ -22,6 +22,67 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ipl-2027-auction-marsh-jansen-fraser-mcgurk-withdrawals',
+    title: "Three Overseas Names, One Big Auction Question: Why IPL 2027 Team Plans Are Shifting",
+    shortTitle: "Three Overseas Names, One Big Auction Question: Why IPL",
+    metaTitle: "IPL 2027 Auction: Marsh, Jansen and Fraser-McGurk Withdrawals Explained",
+    metaDescription: "Three overseas-player changes have reshaped the IPL 2027 auction conversation. Here is what happened and what franchises may need to rethink.",
+    category: "IPL 2027",
+    readTime: '3 Min Read',
+    publishedDate: "14 December 2026",
+    isoDate: "2026-12-14T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-14-dec-2026.webp',
+    heroImageAlt: "Franchise officials discussing player strategy at a cricket auction table; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not a documentary match photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 724,
+    summary: "Mitchell Marsh, Marco Jansen and Jake Fraser-McGurk have all moved away from the expected IPL route, adding fresh uncertainty before auction day.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-developments-to-know", label: "The Developments to Know" },
+      { id: "why-franchises-will-be-watching", label: "Why Franchises Will Be Watching" },
+      { id: "the-bccis-next-discussion", label: "The Bcci’s Next Discussion" },
+      { id: "what-to-watch-on-auction-day", label: "What to Watch on Auction Day" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The IPL 2027 mini-auction is approaching, but franchise planning has already taken an unexpected turn. Mitchell Marsh and Marco Jansen have stepped away from the IPL, while Jake Fraser-McGurk has reportedly withdrawn from the auction and is set to join Multan Sultans in the Pakistan Super League.</p>
+      <h2 id="the-developments-to-know">The Developments to Know</h2>
+      <ul>
+        <li>Mitchell Marsh announced his IPL retirement after being retained by Lucknow Super Giants.</li>
+        <li>Marco Jansen also announced his decision to step away after being retained by Punjab Kings.</li>
+        <li>Jake Fraser-McGurk has withdrawn from the IPL 2027 auction and is set to play for Multan Sultans in the 2027 PSL.</li>
+      </ul>
+      <h2 id="why-franchises-will-be-watching">Why Franchises Will Be Watching</h2>
+      <p>These changes affect more than the names on a squad list. Teams may need to revisit their balance, overseas-player combinations and available auction budgets. A missing fast-bowling all-rounder or explosive top-order option can change a franchise’s priorities.</p>
+      <h2 id="the-bccis-next-discussion">The Bcci’s Next Discussion</h2>
+      <p>The Indian Express reported that the BCCI planned to discuss overseas-player withdrawals with franchise owners and other stakeholders in Goa on December 15, ahead of the auction.</p>
+      <h2 id="what-to-watch-on-auction-day">What to Watch on Auction Day</h2>
+      <p>The mini-auction is scheduled for December 16. Watch how teams address pace-bowling depth, all-rounder roles and top-order power rather than assuming one replacement can cover every gap.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>IPL 2027 mini-auction: December 16</li>
+        <li>Marsh: stepping away from IPL</li>
+        <li>Jansen: stepping away from IPL</li>
+        <li>Fraser-McGurk: reported move to Multan Sultans</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – Jake Fraser-McGurk pulls out of IPL auction, 14 December 2026: <a href="https://indianexpress.com/article/sports/cricket/jake-fraser-mcgurk-pulls-out-of-ipl-auction-psl-multan-sultans-pakistan-11005045/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+        <li>India Today – Fraser-McGurk pulls out of IPL, set to play PSL, 14 December 2026: <a href="https://www.indiatoday.in/sports/cricket/story/psl-ipl-jake-fraser-mcgurk-jansen-marsh-3060922-2026-12-14" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+        <li>The Indian Express – BCCI considers stricter rules after Marsh and Jansen retirements, 13 December 2026 The Fraser-McGurk move is attributed to reports cited by Indian media. The article distinguishes confirmed announcements from reported plans.: <a href="https://indianexpress.com/section/sports/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 14 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'india-vs-sri-lanka-1st-odi-december-2026-key-questions',
     title: "India vs Sri Lanka: 3 Big Questions as the ODI World Cup Build-Up Intensifies",
     shortTitle: "India vs Sri Lanka: 3 Big Questions as the ODI World Cup",
