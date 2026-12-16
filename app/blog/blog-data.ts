@@ -22,6 +22,127 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'daryl-mitchell-lahore-qalandars-psl-ipl-2027-auction',
+    title: "Daryl Mitchell Chooses Lahore Qalandars Deal as IPL 2027 Auction Picture Changes",
+    shortTitle: "Daryl Mitchell Chooses Lahore Qalandars Deal as IPL 2027",
+    metaTitle: "Daryl Mitchell Signs Lahore Qalandars Deal, Withdraws from IPL 2027 Auction",
+    metaDescription: "Daryl Mitchell has signed a two-year deal with Lahore Qalandars and withdrawn from the IPL 2027 auction, adding to the PSL-IPL player movement story.",
+    category: "Franchise Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-15-dec-2026-b.webp',
+    heroImageAlt: "Cricket player in blue training kit preparing with bat and gloves; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "The New Zealand all-rounder has agreed a two-year PSL deal and withdrawn from the IPL auction, adding another twist to the franchise-cricket calendar.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "what-is-confirmed", label: "What Is Confirmed?" },
+      { id: "why-this-is-a-big-franchise-cricket-story", label: "Why This Is A Big Franchise-cricket Story" },
+      { id: "the-wider-auction-context", label: "The Wider Auction Context" },
+      { id: "what-to-watch-next", label: "What to Watch Next" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The competition between major T20 leagues has gained another talking point. New Zealand all-rounder Daryl Mitchell has signed a two-year deal with Lahore Qalandars in the Pakistan Super League and withdrawn from the IPL 2027 auction, according to reports and confirmation from the PSL franchise’s owner.</p>
+      <h2 id="what-is-confirmed">What Is Confirmed?</h2>
+      <ul>
+        <li>Mitchell has signed a two-year direct deal with Lahore Qalandars for PSL 12.</li>
+        <li>The reported contract value is US$1 million in total, or US$500,000 per season; the franchise owner confirmed the agreement.</li>
+        <li>Mitchell withdrew from the IPL 2027 auction pool ahead of the Goa event.</li>
+      </ul>
+      <h2 id="why-this-is-a-big-franchise-cricket-story">Why This Is A Big Franchise-cricket Story</h2>
+      <p>Mitchell had been included on the IPL auction list. His move highlights how player availability is shaped by contract length, scheduling, workload and opportunities across different leagues.</p>
+      <h2 id="the-wider-auction-context">The Wider Auction Context</h2>
+      <p>Other overseas players have also changed their plans or joined PSL teams. The IPL auction pool was updated as players withdrew and replacement names were added.</p>
+      <h2 id="what-to-watch-next">What to Watch Next</h2>
+      <p>The longer-term question is whether more players will choose direct league contracts over auction uncertainty. For franchises, the challenge is securing overseas talent while managing international calendars and player workload.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Player: Daryl Mitchell (New Zealand)</li>
+        <li>PSL team: Lahore Qalandars</li>
+        <li>Deal: two years; reported US$1 million total</li>
+        <li>IPL status: withdrew from 2027 auction</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters – New Zealand duo Mitchell and Bracewell join PSL amid IPL rivalry, 15 December 2026: <a href="https://www.reuters.com/sports/cricket/new-zealand-duo-mitchell-bracewell-join-psl-amid-ipl-rivalry-2026-12-15/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">reuters.com</a></li>
+        <li>The PSL – Daryl Mitchell deal details, 15 December 2026: <a href="https://thepsl.pk/transfers-draft/daryl-mitchell-psl/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">thepsl.pk</a></li>
+        <li>Times of India – Latest changes to IPL auction list, 15 December 2026 The deal and withdrawal are reported as confirmed in the cited sources. The contract value is attributed to the franchise owner’s confirmation as reported by Reuters and other outlets.: <a href="https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/mayank-agarwal-and-conway-in-daryl-mitchell-and-mendis-out-total-slots-increased-to-68-the-latest-changes-to-ipl-auction/articleshow/136763084.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
+    slug: 'kl-rahul-delhi-capitals-captain-ipl-2027',
+    title: "KL Rahul Named Delhi Capitals Captain for IPL 2027: A New Leadership Era Begins",
+    shortTitle: "KL Rahul Named Delhi Capitals Captain for IPL 2027: A New",
+    metaTitle: "KL Rahul Becomes Delhi Capitals Captain for IPL 2027",
+    metaDescription: "Delhi Capitals have appointed KL Rahul captain for IPL 2027, replacing Axar Patel. Here are the key details behind the franchise leadership change.",
+    category: "IPL",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-15-dec-2026-a.webp',
+    heroImageAlt: "Indian cricket batter in blue training jersey holding batting gloves at a practice ground; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "Rahul replaces Axar Patel as skipper, bringing previous IPL captaincy experience into a major franchise reshuffle.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-captaincy-change", label: "The Captaincy Change" },
+      { id: "why-rahul-fits-the-role", label: "Why Rahul Fits the Role" },
+      { id: "a-wider-reset-at-delhi", label: "A Wider Reset at Delhi" },
+      { id: "what-fans-will-watch", label: "What Fans Will Watch" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Delhi Capitals have confirmed KL Rahul as their captain for the 2027 Indian Premier League season. The announcement, made on 14 December, places the experienced India wicketkeeper-batter at the centre of the franchise’s next campaign and ends Axar Patel’s stint as captain.</p>
+      <h2 id="the-captaincy-change">The Captaincy Change</h2>
+      <ul>
+        <li>Rahul, 34, has been appointed captain of the Delhi Capitals men’s team for IPL 2027.</li>
+        <li>He replaces Axar Patel, who led the side in the previous two seasons.</li>
+        <li>Rahul has earlier captained Punjab Kings and Lucknow Super Giants in the IPL.</li>
+      </ul>
+      <h2 id="why-rahul-fits-the-role">Why Rahul Fits the Role</h2>
+      <p>Rahul has experience batting at different positions and leading teams through long league campaigns. Delhi’s management highlighted his consistency, composure and understanding of the game when announcing the decision.</p>
+      <h2 id="a-wider-reset-at-delhi">A Wider Reset at Delhi</h2>
+      <p>The captaincy announcement comes amid changes to the coaching group. The franchise has signalled a fresh approach as it prepares for the next IPL season.</p>
+      <h2 id="what-fans-will-watch">What Fans Will Watch</h2>
+      <p>The key questions will be how Rahul balances his own batting role with leadership, how the team settles its top order, and whether the new leadership group can turn potential into consistent results.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>New captain: KL Rahul</li>
+        <li>Previous captain: Axar Patel</li>
+        <li>Season: IPL 2027</li>
+        <li>Announcement: 14 December 2026</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Delhi Capitals – Official announcement appointing KL Rahul captain, 14 December 2026: <a href="https://www.delhicapitals.in/news/delhi-capitals-appoint-kl-rahul-as-captain-ahead-of-ipl-2027" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">delhicapitals.in</a></li>
+        <li>Reuters – Rahul replaces Axar as Delhi captain ahead of IPL 2027 The appointment is confirmed by the franchise. The article does not assume a final playing XI or predict the team’s IPL 2027 performance.: <a href="https://www.reuters.com/sports/cricket/rahul-replaces-axar-delhi-captain-ahead-ipl-2027-2026-12-14/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
     slug: 'ipl-2027-auction-marsh-jansen-fraser-mcgurk-withdrawals',
     title: "Three Overseas Names, One Big Auction Question: Why IPL 2027 Team Plans Are Shifting",
     shortTitle: "Three Overseas Names, One Big Auction Question: Why IPL",
