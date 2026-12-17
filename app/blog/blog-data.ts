@@ -22,6 +22,123 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ben-stokes-kkr-14-crore-ipl-2027-auction',
+    title: "Ben Stokes Returns to IPL with KKR: England Star Sold for ₹14 Crore After Bidding Battle",
+    shortTitle: "Ben Stokes Returns to IPL with KKR: England Star Sold for",
+    metaTitle: "Ben Stokes Joins KKR for ₹14 Crore at IPL 2027 Auction",
+    metaDescription: "Kolkata Knight Riders signed Ben Stokes for ₹14 crore after a bidding battle with RCB, bringing the England all-rounder back to the IPL.",
+    category: "IPL",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-16-dec-2026-b.webp',
+    heroImageAlt: "Cricket batter playing an attacking shot during a professional match; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "Kolkata Knight Riders beat Royal Challengers Bengaluru to sign the experienced all-rounder at the 2027 auction.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "how-the-bidding-unfolded", label: "How the Bidding Unfolded" },
+      { id: "a-return-after-three-seasons", label: "A Return After Three Seasons" },
+      { id: "what-kkr-may-expect", label: "What Kkr May Expect" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Ben Stokes is set for an IPL return after Kolkata Knight Riders signed the England all-rounder for ₹14 crore at the 2027 mini-auction. KKR had to fend off a strong challenge from Royal Challengers Bengaluru before completing the deal, making Stokes one of the auction’s headline overseas signings.</p>
+      <h2 id="how-the-bidding-unfolded">How the Bidding Unfolded</h2>
+      <ul>
+        <li>Stokes entered the auction with a base price of ₹2 crore.</li>
+        <li>KKR and RCB were involved in a prolonged bidding contest.</li>
+        <li>KKR eventually secured him for ₹14 crore.</li>
+      </ul>
+      <h2 id="a-return-after-three-seasons">A Return After Three Seasons</h2>
+      <p>Stokes last appeared in the IPL in 2023 for Chennai Super Kings, making two appearances that season. The 2027 auction signing marks his return to the competition after an extended absence.</p>
+      <h2 id="what-kkr-may-expect">What Kkr May Expect</h2>
+      <p>Stokes brings experience as a batter, bowler and leader. His availability, fitness and workload management will be important factors as KKR plans its squad for the season.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>The ₹14 crore deal shows KKR’s interest in adding proven international experience. The real measure will come when Stokes is available and contributes consistently on the field.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Player: Ben Stokes</li>
+        <li>Team: Kolkata Knight Riders</li>
+        <li>Auction price: ₹14 crore</li>
+        <li>Base price: ₹2 crore</li>
+        <li>Last IPL appearance: 2023</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Cricbuzz – KKR sign Ben Stokes for INR 14 crore, 16 December 2026: <a href="https://www.cricbuzz.com/cricket-news/141306/ipl-2027-auction-kkr-sign-ben-stokes-for-inr-14-cr-cricbuzzcom" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">cricbuzz.com</a></li>
+        <li>Hindustan Times – Ben Stokes bags ₹14 crore as KKR beat RCB, 16 December 2026 The auction price and franchise are confirmed by auction reporting. The article does not predict Stokes’ availability or performance during the season.: <a href="https://www.hindustantimes.com/cricket/ben-stokes-bags-inr-14-crore-as-kkr-beat-rcb-in-intense-bidding-war-at-ipl-2027-auction-101797402343124.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">hindustantimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
+    slug: 'siddharth-joon-lsg-19-75-crore-ipl-2027-auction',
+    title: "Siddharth Joon Makes IPL Auction History with ₹19.75 Crore Lucknow Super Giants Deal",
+    shortTitle: "Siddharth Joon Makes IPL Auction History with ₹19.75",
+    metaTitle: "Siddharth Joon Sold to LSG for ₹19.75 Crore in IPL 2027 Auction",
+    metaDescription: "Lucknow Super Giants signed uncapped wicketkeeper-batter Siddharth Joon for ₹19.75 crore, setting an IPL auction record for an uncapped player.",
+    category: "IPL",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-16-dec-2026-a.webp',
+    heroImageAlt: "Cricket wicketkeeper preparing to collect the ball behind the stumps; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "The uncapped wicketkeeper-batter became the most expensive uncapped player in IPL auction history at the 2027 mini-auction.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-record-breaking-bid", label: "The Record-breaking Bid" },
+      { id: "why-the-price-drew-attention", label: "Why the Price Drew Attention" },
+      { id: "what-it-means-for-lsg", label: "What IT Means for Lsg" },
+      { id: "the-bigger-auction-story", label: "The Bigger Auction Story" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The IPL 2027 auction in Goa delivered a major breakthrough for Indian domestic cricket. Wicketkeeper-batter Siddharth Joon was picked up by Lucknow Super Giants for ₹19.75 crore, making him the most expensive uncapped player in IPL auction history. His price became one of the biggest talking points of the auction day.</p>
+      <h2 id="the-record-breaking-bid">The Record-breaking Bid</h2>
+      <ul>
+        <li>Joon’s winning price was ₹19.75 crore.</li>
+        <li>Lucknow Super Giants secured the uncapped wicketkeeper-batter.</li>
+        <li>The amount set a new record for an uncapped player at an IPL auction.</li>
+      </ul>
+      <h2 id="why-the-price-drew-attention">Why the Price Drew Attention</h2>
+      <p>A bid of this size for an uncapped player highlights how franchises assess specialist roles, domestic performances and long-term squad needs. Wicketkeeping depth and batting flexibility can be valuable across a long tournament.</p>
+      <h2 id="what-it-means-for-lsg">What IT Means for Lsg</h2>
+      <p>The franchise has made a major investment in a player who will now face the challenge of adapting to the pressure and pace of the IPL. His role in the final playing XI will depend on form, team balance and the coaching staff’s plans.</p>
+      <h2 id="the-bigger-auction-story">The Bigger Auction Story</h2>
+      <p>The 2027 auction showed that uncapped Indian talent can attract intense bidding. But a high auction price is only the beginning; consistent performances at the highest level will decide the next chapter.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Player: Siddharth Joon</li>
+        <li>Team: Lucknow Super Giants</li>
+        <li>Auction price: ₹19.75 crore</li>
+        <li>Record: most expensive uncapped player in IPL auction history</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – IPL 2027 auction live updates and Siddharth Joon record bid, 16 December 2026: <a href="https://indianexpress.com/article/sports/cricket/ipl-auction-2027-live-update-goa-rcb-csk-mi-kkr-srh-dc-gt-pbks-rr-lsg-sold-players-11006528/lite/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+        <li>Times of India – Full list of IPL 2027 auction sold and unsold players, 16 December 2026 The auction price and record status are based on contemporaneous auction reporting. A high bid does not guarantee a starting place or future performance.: <a href="https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-full-list-of-sold-and-unsold-players-for-all-teams/articleshow/136781606.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
     slug: 'daryl-mitchell-lahore-qalandars-psl-ipl-2027-auction',
     title: "Daryl Mitchell Chooses Lahore Qalandars Deal as IPL 2027 Auction Picture Changes",
     shortTitle: "Daryl Mitchell Chooses Lahore Qalandars Deal as IPL 2027",
