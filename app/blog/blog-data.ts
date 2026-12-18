@@ -22,6 +22,122 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'bcci-warning-late-ipl-withdrawals-2027',
+    title: "BCCI Warns of Tough Action Over Late IPL Withdrawals: What the Contract Dispute Means",
+    shortTitle: "BCCI Warns of Tough Action Over Late IPL Withdrawals:",
+    metaTitle: "BCCI Warning on Late IPL Withdrawals: Contract Rules Explained",
+    metaDescription: "BCCI has warned of strict action over late overseas IPL withdrawals. Here is the background, existing two-season rule and what may happen next.",
+    category: "IPL",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-17-dec-2026-b.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to ipl • governance & player contracts SOURCE & EDITORIAL NOTE • India Today – BCCI warning over late IPL withdrawals This article distinguishes public statements from existing rule context. It does not treat a warning as a final legal finding against any named player.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 429,
+    heroImageHeight: 356,
+    summary: "The warning follows withdrawals by overseas players after franchise commitments, putting player availability and contract clarity in focus.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "what-triggered-the-warning", label: "What Triggered the Warning?" },
+      { id: "what-did-the-bcci-say", label: "What Did the BCCI Say?" },
+      { id: "important-contract-context", label: "Important Contract Context" },
+      { id: "why-franchises-are-concerned", label: "Why Franchises Are Concerned" },
+      { id: "what-to-watch-next", label: "What to Watch Next" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>A debate has emerged around overseas player commitments after several late withdrawals ahead of the 2027 season. BCCI secretary Devajit Saikia has publicly warned that players who breach commitments could face severe consequences.</p>
+      <h2 id="what-triggered-the-warning">What Triggered the Warning?</h2>
+      <p>Reports identify withdrawals involving Marco Jansen, Mitchell Marsh and Liam Livingstone. The issue is sensitive when a player has already been retained or signed and then pulls out close to the season.</p>
+      <h2 id="what-did-the-bcci-say">What Did the BCCI Say?</h2>
+      <p>Saikia said players who breach commitments or withdraw at the last moment should not expect to return to the IPL or take up BCCI assignments. Franchises may also consider legal action where contracts have been breached.</p>
+      <h2 id="important-contract-context">Important Contract Context</h2>
+      <p>Existing IPL regulations for the 2025–27 cycle describe a two-season suspension for an overseas player bought at auction who withdraws without an accepted reason, with exceptions for genuine injury or personal circumstances. The latest public warning signals a tougher stance, but individual cases depend on the applicable rules, contracts and facts.</p>
+      <h2 id="why-franchises-are-concerned">Why Franchises Are Concerned</h2>
+      <p>A late withdrawal can disrupt squad plans, auction budgets, replacement strategy and preparation. It affects the balance between player flexibility and a franchise’s right to rely on a commitment.</p>
+      <h2 id="what-to-watch-next">What to Watch Next</h2>
+      <p>Watch for formal rule changes, contract revisions and decisions in individual cases. Public statements should not be confused with a final legal ruling in every case.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Issue: overseas player withdrawals after commitments</li>
+        <li>BCCI secretary: Devajit Saikia</li>
+        <li>Possible franchise legal action flagged</li>
+        <li>Existing rule context: two-season suspension, with exceptions</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>indiatoday.in: <a href="https://www.indiatoday.in/sports/cricket/story/bcci-devajit-saikia-warning-late-withdrawal-overseas-players-3062437-2026-12-16" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiatoday.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-pathirana-28-crore-record',
+    title: "Matheesha Pathirana Becomes IPL’s Costliest Player as Mumbai Indians Bid ₹28 Crore",
+    shortTitle: "Matheesha Pathirana Becomes IPL’s Costliest Player as",
+    metaTitle: "IPL 2027 Auction: Pathirana Sets Record with ₹28 Crore Deal",
+    metaDescription: "Mumbai Indians bought Matheesha Pathirana for ₹28 crore at the IPL 2027 auction, setting a new record. Uncapped players also made history.",
+    category: "IPL",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-17-dec-2026-a.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to ipl • auction records SOURCE & EDITORIAL NOTE • The Economic Times – Mumbai Indians break record with ₹28 crore bid Auction prices and team allocations are based on reports published on 17 December 2026. Price is not a guarantee of on-field performance.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 429,
+    heroImageHeight: 356,
+    summary: "The Sri Lankan fast bowler’s price moves past the previous auction record, while uncapped Indian players also make headlines.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-biggest-bid", label: "The Biggest Bid" },
+      { id: "uncapped-players-also-set-records", label: "Uncapped Players Also Set Records" },
+      { id: "how-the-auction-was-set-up", label: "How the Auction Was Set UP" },
+      { id: "what-it-means-for-mumbai", label: "What IT Means for Mumbai" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The IPL 2027 mini-auction in Goa produced a new record. Mumbai Indians secured Matheesha Pathirana for ₹28 crore, making him the most expensive player in IPL auction history and moving past the previous high of ₹27 crore paid for Rishabh Pant in 2024.</p>
+      <h2 id="the-biggest-bid">The Biggest Bid</h2>
+      <p>Pathirana’s ₹28 crore deal was the headline purchase. The price reflects the premium franchises are willing to pay for a specialist fast bowler with a distinctive T20 role.</p>
+      <h2 id="uncapped-players-also-set-records">Uncapped Players Also Set Records</h2>
+      <ul>
+        <li>Siddharth Joon went to Lucknow Super Giants for ₹19.75 crore, becoming the most expensive uncapped player.</li>
+        <li>Bailapudi Yeswanth was bought by Sunrisers Hyderabad for ₹15.25 crore.</li>
+        <li>Nahid Rana joined Rajasthan Royals for ₹15 crore.</li>
+      </ul>
+      <h2 id="how-the-auction-was-set-up">How the Auction Was Set UP</h2>
+      <p>Teams entered with 184 players retained, including 55 overseas players, and 66 slots available to fill. The auction returned to India after three years overseas.</p>
+      <h2 id="what-it-means-for-mumbai">What IT Means for Mumbai</h2>
+      <p>The key question is how Mumbai use Pathirana across the innings and manage his workload. A record price brings attention, but performance will be judged during the season.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>Pathirana owns the new auction price record. The uncapped-player bids also show franchises investing heavily in emerging Indian talent.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Pathirana: ₹28 crore to Mumbai Indians</li>
+        <li>Previous auction record: ₹27 crore</li>
+        <li>Siddharth Joon: ₹19.75 crore</li>
+        <li>Bailapudi Yeswanth: ₹15.25 crore</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>economictimes.indiatimes.com: <a href="https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-mumbai-indians-break-record-with-28-crore-bid-for-matheesha-pathirana/articleshow/136801098.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">economictimes.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
     slug: 'ben-stokes-kkr-14-crore-ipl-2027-auction',
     title: "Ben Stokes Returns to IPL with KKR: England Star Sold for ₹14 Crore After Bidding Battle",
     shortTitle: "Ben Stokes Returns to IPL with KKR: England Star Sold for",
