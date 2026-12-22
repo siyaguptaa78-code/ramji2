@@ -22,6 +22,315 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'vaibhav-sooryavanshi-india-home-debut-december-2026',
+    title: "Vaibhav Sooryavanshi in the Spotlight: Could the Young Batter Get an India Home Debut?",
+    shortTitle: "Vaibhav Sooryavanshi in the Spotlight: Could the...",
+    metaTitle: "Vaibhav Sooryavanshi: India Home Debut Watch",
+    metaDescription: "Vaibhav Sooryavanshi is attracting attention ahead of India’s next assignment. Here is why his domestic performances have put him in the conversation.",
+    category: "Young Indian Talent",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-21-1.webp',
+    heroImageAlt: "Young batter practising a shot on a cricket ground",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 280,
+    summary: "Vaibhav Sooryavanshi is attracting attention ahead of India’s next assignment. Here is why his domestic performances have put him in the conversation.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-the-discussion-has-started", label: "Why the discussion has started" },
+      { id: "talent-is-only-one-part-of-selection", label: "Talent is only one part of selection" },
+      { id: "what-a-debut-would-mean", label: "What a debut would mean" },
+      { id: "follow-confirmed-updates", label: "Follow confirmed updates" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>A young batter is once again at the centre of India cricket conversation. Vaibhav Sooryavanshi has drawn attention through his domestic performances, and the possibility of a senior India appearance has become a talking point ahead of the team’s next assignment.</p>
+      <h2 id="why-the-discussion-has-started">Why the discussion has started</h2>
+      <p>The Indian Express reported on December 21 that Sooryavanshi’s recent domestic appearances have put him in the frame for attention, with the upcoming Rajkot fixture adding to the interest. Selection, however, is never confirmed until the team announcement.</p>
+      <h2 id="talent-is-only-one-part-of-selection">Talent is only one part of selection</h2>
+      <p>A young player may have strong numbers, but selectors also consider role, conditions, team balance and readiness for the level. The transition from age-group or domestic cricket to international cricket is a major step.</p>
+      <h2 id="what-a-debut-would-mean">What a debut would mean</h2>
+      <p>If selected, a debut would be a milestone for the player and a moment for Indian cricket’s youth pathway. If not selected, that should not be treated as a setback; consistent performances over time matter more than one selection window.</p>
+      <h2 id="follow-confirmed-updates">Follow confirmed updates</h2>
+      <p>Fans should rely on official BCCI announcements and match scorecards for final selection and playing XI details. Social-media graphics and speculative posts can spread quickly, but they are not confirmation.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Sooryavanshi is attracting attention after domestic performances.</li>
+        <li>A possible debut remains speculation until an official squad or XI is announced.</li>
+        <li>Selection depends on role, team balance and readiness—not headlines alone.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express — Will Vaibhav Sooryavanshi make his India home debut?: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+        <li>The Indian Express — Cricket news updates, December 21: <a href="https://indianexpress.com/section/cricket/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-sri-lanka-t20i-series-world-cup-preparation-december-2026',
+    title: "India vs Sri Lanka T20Is: Why the Home Series Is More Than a Results Test",
+    shortTitle: "India vs Sri Lanka T20Is: Why the Home Series Is...",
+    metaTitle: "India vs Sri Lanka T20Is: Team Preparation and Key Questions",
+    metaDescription: "India’s upcoming T20I series against Sri Lanka offers a chance to test combinations and prepare for the T20 World Cup in Australia.",
+    category: "India T20",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-21-2.webp',
+    heroImageAlt: "Shreyas Iyer batting for India in a T20 international",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 280,
+    summary: "India’s upcoming T20I series against Sri Lanka offers a chance to test combinations and prepare for the T20 World Cup in Australia.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-conditions-are-part-of-the-story", label: "Why conditions are part of the story" },
+      { id: "what-the-team-can-learn", label: "What the team can learn" },
+      { id: "why-shreyas-iyer-is-in-focus", label: "Why Shreyas Iyer is in focus" },
+      { id: "what-fans-should-watch", label: "What fans should watch" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>India’s next T20I assignment against Sri Lanka is arriving at an important point in the calendar. The series is not only about winning matches at home; it is also an opportunity to test combinations before the T20 World Cup in Australia.</p>
+      <h2 id="why-conditions-are-part-of-the-story">Why conditions are part of the story</h2>
+      <p>The current discussion around India’s preparation is whether home pitches provide enough exposure to the bounce and movement expected in Australia. A strong home record is useful, but teams also need plans for conditions that challenge their usual scoring patterns.</p>
+      <h2 id="what-the-team-can-learn">What the team can learn</h2>
+      <p>The series gives the management a chance to assess batting roles, bowling options and the balance between specialists and all-rounders. Players may be judged not only on runs and wickets but also on how they respond when conditions change.</p>
+      <h2 id="why-shreyas-iyer-is-in-focus">Why Shreyas Iyer is in focus</h2>
+      <p>The Indian Express preview highlighted Iyer’s role in the team’s current plans. His responsibility as a leader and batter makes this series an opportunity to build clarity around the middle order and the team’s approach.</p>
+      <h2 id="what-fans-should-watch">What fans should watch</h2>
+      <p>Look beyond the final score. Notice how India handle the powerplay, whether the middle overs keep momentum, and how the bowling attack adapts when the pitch does not offer easy assistance.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>The series is an opportunity to prepare for the T20 World Cup in Australia.</li>
+        <li>Pitch conditions and adaptability are key discussion points.</li>
+        <li>Team combinations and middle-order roles deserve attention.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express — India vs Sri Lanka T20I preview: <a href="https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-t20i-preview-flat-decks-shreyas-iyer-gautam-gambhir-11014880/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+        <li>The Indian Express — Cricket news updates, December 21: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'roberto-martinez-usmnt-coach-talks-december-2026',
+    title: "Roberto Martínez in the USMNT Frame: A Big Name, but the Deal Is Not Final Yet",
+    shortTitle: "Roberto Martínez in the USMNT Frame: A Big Name, but...",
+    metaTitle: "Roberto Martínez in the USMNT Frame: A Big Name, but the Deal Is Not Final Yet",
+    metaDescription: "The US Soccer Federation is working on a deal for Roberto Martínez to coach the men’s national team, subject to board approval.",
+    category: "Football",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-19-3.webp',
+    heroImageAlt: "Roberto Martínez in the USMNT Frame: A Big Name, but the Deal Is Not Final Yet",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "The US Soccer Federation is working on a deal for Roberto Martínez to coach the men’s national team, subject to board approval.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "talks-are-underway", label: "Talks are underway" },
+      { id: "a-coach-with-major-tournament-experience", label: "A coach with major tournament experience" },
+      { id: "why-the-us-job-is-a-major-challenge", label: "Why the US job is a major challenge" },
+      { id: "what-happens-next", label: "What happens next" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>The United States could be turning to an experienced international coach for its next chapter. Roberto Martínez has emerged as the preferred candidate to replace Mauricio Pochettino, but the appointment was not yet final as of December 19.</p>
+      <h2 id="talks-are-underway">Talks are underway</h2>
+      <p>The Associated Press reported that the U.S. Soccer Federation was working on a deal with Martínez. The agreement still required approval from the federation’s board, so it should be described as a developing story rather than a completed appointment.</p>
+      <h2 id="a-coach-with-major-tournament-experience">A coach with major tournament experience</h2>
+      <p>Martínez led Belgium to third place at the 2018 World Cup and later coached Portugal. His teams have worked with high-profile players and competed at the highest international level.</p>
+      <h2 id="why-the-us-job-is-a-major-challenge">Why the US job is a major challenge</h2>
+      <p>The next cycle will require building on the national team’s recent World Cup experience while preparing for the next major tournament. The coach will need to balance established internationals with younger players coming through the system.</p>
+      <h2 id="what-happens-next">What happens next</h2>
+      <p>The key step is formal confirmation from U.S. Soccer. Until that happens, the story remains about negotiations and the direction the federation appears to be considering.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Martínez is the leading candidate in reported negotiations.</li>
+        <li>The deal still requires U.S. Soccer board approval.</li>
+        <li>He previously coached Belgium and Portugal.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Associated Press via Yahoo Sports: <a href="https://sports.yahoo.com/soccer/articles/united-states-national-team-working-172521488.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">sports.yahoo.com</a></li>
+        <li>Reuters: <a href="https://www.reuters.com/sports/soccer/report-roberto-martinez-be-named-usmnt-coach--flm-2026-12-18/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-canada-davis-cup-bengaluru-february-2027',
+    title: "Bengaluru Gets the Davis Cup Call: India to Face Canada on Home Hard Courts",
+    shortTitle: "Bengaluru Gets the Davis Cup Call: India to Face...",
+    metaTitle: "Bengaluru Gets the Davis Cup Call: India to Face Canada on Home Hard Courts",
+    metaDescription: "India’s Davis Cup Qualifiers tie against Canada will be played at Bengaluru’s SM Krishna Stadium on February 6–7, 2027, on hard courts.",
+    category: "Tennis",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-19-4.webp',
+    heroImageAlt: "Bengaluru Gets the Davis Cup Call: India to Face Canada on Home Hard Courts",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "India’s Davis Cup Qualifiers tie against Canada will be played at Bengaluru’s SM Krishna Stadium on February 6–7, 2027, on hard courts.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "the-venue-is-confirmed", label: "The venue is confirmed" },
+      { id: "bopanna-s-input-mattered", label: "Bopanna’s input mattered" },
+      { id: "why-the-tie-is-important", label: "Why the tie is important" },
+      { id: "what-fans-should-watch", label: "What fans should watch" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>Indian tennis has a major home date to circle. Bengaluru has been selected to host India’s Davis Cup Qualifiers Round I tie against Canada on February 6 and 7, 2027.</p>
+      <h2 id="the-venue-is-confirmed">The venue is confirmed</h2>
+      <p>The tie will take place on a hard court at SM Krishna Stadium. Bengaluru was selected after hosting proposals were considered from the city and Raipur.</p>
+      <h2 id="bopanna-s-input-mattered">Bopanna’s input mattered</h2>
+      <p>India’s newly appointed Davis Cup captain Rohan Bopanna was consulted on the venue decision and sought player feedback on preferred conditions. The choice was made with surface, climate and altitude in mind.</p>
+      <h2 id="why-the-tie-is-important">Why the tie is important</h2>
+      <p>The Davis Cup is a team event where home conditions can matter. A familiar surface and local support could help India, but Canada will arrive with the same goal: win the tie and move forward in the qualifiers.</p>
+      <h2 id="what-fans-should-watch">What fans should watch</h2>
+      <p>The final team line-ups and ticketing details will become clearer closer to February. For now, the date and venue give Indian tennis fans a clear target on the calendar.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>India face Canada on February 6–7, 2027.</li>
+        <li>The tie will be played on hard courts at SM Krishna Stadium.</li>
+        <li>Rohan Bopanna was consulted on the venue choice.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Tennis Daily: <a href="https://indiantennisdaily.com/2026/12/18/bengaluru-to-host-india-vs-canada-2027-davis-cup-qualifiers-round-i-tie-on-february-6-7/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indiantennisdaily.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'kieron-pollard-ends-16-year-mumbai-indians-playing-career-2026',
+    title: "Kieron Pollard Closes His 16-Year MI Playing Chapter — The Next Role Is on the Sideline",
+    shortTitle: "Kieron Pollard Closes His 16-Year MI Playing Chapter...",
+    metaTitle: "Kieron Pollard Closes His 16-Year MI Playing Chapter — The Next Role Is on the Sideline",
+    metaDescription: "Kieron Pollard has ended his 16-year playing association with Mumbai Indians-owned teams and will lead Mumbai Indians as head coach in IPL 2027.",
+    category: "T20 Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-18-5.webp',
+    heroImageAlt: "Kieron Pollard Closes His 16-Year MI Playing Chapter — The Next Role Is on the Sideline",
+    heroImageCaption: "Kieron Pollard batting for Somerset in 2010. Archive photograph, not from his final MI Emirates match.",
+    heroImageWidth: 1200,
+    heroImageHeight: 545,
+    summary: "Kieron Pollard has ended his 16-year playing association with Mumbai Indians-owned teams and will lead Mumbai Indians as head coach in IPL 2027.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>One of T20 cricket’s most recognisable power-hitters has closed a long chapter. Kieron Pollard has announced the end of his playing association with Mumbai Indians-owned franchises after 16 years.</p>
+      <p>Pollard’s announcement followed MI Emirates’ elimination from the ILT20. The West Indies all-rounder said he would no longer represent the Mumbai Indians family as a player, bringing an association that began in 2010 to an end.</p>
+      <p>His record with Mumbai Indians includes five IPL titles and two Champions League trophies. He also represented MI-owned teams in other franchise competitions, winning titles with MI New York and MI Emirates.</p>
+      <p>This is not a retirement from all cricket. Pollard has indicated that he expects to play in the Caribbean Premier League next year. His Mumbai Indians connection will continue in a new role: he is set to take charge as the franchise’s head coach for IPL 2027.</p>
+      <p>The transition is a natural next step for a player who spent years around the franchise dressing room. The challenge now is to bring that experience into leadership, planning and player development.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>Pollard’s move marks more than the end of a playing career with one franchise group. It is a shift from delivering in pressure moments to helping prepare the next generation to handle them.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>MI playing association: 16 years, beginning in 2010</li>
+        <li>Mumbai Indians honours: five IPL titles and two Champions League titles</li>
+        <li>Pollard is not retiring from all cricket; CPL remains in his plans</li>
+        <li>Next MI role: head coach for IPL 2027</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>India Today report: <a href="https://www.indiatoday.in/sports/cricket/story/kieron-pollard-ends-mi-franchises-playing-career-after-ilt20-exit-3063932-2026-12-18" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.indiatoday.in</a></li>
+        <li>Cricbuzz report: <a href="https://www.cricbuzz.com/cricket-news/141337/pollard-ends-playing-career-with-mi-owned-franchises" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'cricket-t20-brisbane-2032-olympics-australia-hopeful',
+    title: "Brisbane 2032: Cricket Australia Sees a Real Chance for T20 to Return to the Olympics",
+    shortTitle: "Brisbane 2032: Cricket Australia Sees a Real Chance...",
+    metaTitle: "Brisbane 2032: Cricket Australia Sees a Real Chance for T20 to Return to the Olympics",
+    metaDescription: "Cricket Australia chief Todd Greenberg says he is hopeful T20 cricket will be included at Brisbane 2032 after its scheduled Olympic debut at Los Angeles 2028.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-18-6.webp',
+    heroImageAlt: "Brisbane 2032: Cricket Australia Sees a Real Chance for T20 to Return to the Olympics",
+    heroImageCaption: "Cricket stadium photograph used as an illustrative image for the Olympic discussion.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Cricket Australia chief Todd Greenberg says he is hopeful T20 cricket will be included at Brisbane 2032 after its scheduled Olympic debut at Los Angeles 2028.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>Cricket’s Olympic story may extend beyond Los Angeles 2028. Cricket Australia chief executive Todd Greenberg has said he is very hopeful that the sport will feature at the Brisbane 2032 Games.</p>
+      <p>T20 cricket is scheduled to make its Olympic debut at Los Angeles 2028. The next question is whether the format can remain part of the programme when the Games move to Australia four years later.</p>
+      <p>Greenberg said cricket had been named among the candidate disciplines for Brisbane 2032 and that discussions between Cricket Australia, the International Cricket Council and Olympic organisers were continuing. His comments show optimism, but they are not confirmation that cricket has secured a place.</p>
+      <p>The format has a practical advantage: T20 matches are shorter and easier to schedule than traditional multi-day cricket. Olympic inclusion could also introduce the sport to new audiences and give players the chance to compete for an Olympic medal.</p>
+      <p>The final decision will depend on the Olympic programme process. For now, Los Angeles 2028 is the confirmed next milestone, while Brisbane remains a strong possibility that cricket’s administrators will keep pursuing.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>Olympic participation could give cricket a wider global stage. The key distinction is between a confirmed LA 2028 appearance and the still-pending Brisbane 2032 decision.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>T20 cricket is scheduled for the LA 2028 Olympics</li>
+        <li>Cricket is among the candidate disciplines for Brisbane 2032</li>
+        <li>Cricket Australia CEO Todd Greenberg is optimistic</li>
+        <li>Brisbane 2032 inclusion is not yet confirmed</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters report, December 18: <a href="https://www.reuters.com/sports/cricket/cricket-australia-very-hopeful-sport-will-make-cut-2032-games-2026-12-18/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+        <li>Rediff report: <a href="https://www.rediff.com/cricket/report/australia-hopeful-of-crickets-return-at-brisbane-2032-olympics/20261218.htm" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.rediff.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'bcci-warning-late-ipl-withdrawals-2027',
     title: "BCCI Warns of Tough Action Over Late IPL Withdrawals: What the Contract Dispute Means",
     shortTitle: "BCCI Warns of Tough Action Over Late IPL Withdrawals:",
@@ -616,7 +925,7 @@ export const RAMJI2_BLOG_POSTS: BlogPost[] = [
 
       <h2 id="sources">Sources</h2>
       <ul>
-        <li>Motorsport.com – F1 Abu Dhabi GP: Verstappen beats Piastri to victory: <a href="https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">motorsport.com</a></li>
+        <li>Motorsport.com – F1 Abu Dhabi GP: Verstappen beats Piastri to victory: <a href="https://www.motorsport.com/f1/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">motorsport.com</a></li>
         <li>Grandprix.com – Abu Dhabi GP 2026 race notes: <a href="https://www.grandprix.com/races/abu-dhabi-gp-2026-race-notes.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">grandprix.com</a></li>
       </ul>
       <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">

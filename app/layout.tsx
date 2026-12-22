@@ -106,7 +106,7 @@ export default function RootLayout({
         'logo': `${config.domain}/images/logo.png`,
         'sameAs': [
           'https://www.ramji247sport.com/',
-          'https://ramji247cricket.live/',
+          'https://www.ramji247cricket.live/',
           'https://ramji247ipl.com/',
           'https://ramji247online.com/',
           'https://wa.me/918360750829'
