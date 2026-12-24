@@ -22,6 +22,190 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'fc-goa-beat-mohun-bagan-2-1-isl-december-2026',
+    title: "FC Goa Beat Mohun Bagan 2–1 to Close 2026 with a Statement ISL Win",
+    shortTitle: "FC Goa Beat Mohun Bagan 2–1 to Close 2026 with a...",
+    metaTitle: "FC Goa Beat Mohun Bagan 2–1 in ISL 2026–27: Match Report",
+    metaDescription: "FC Goa defeated Mohun Bagan Super Giant 2–1 in the ISL on 22 December, with goals from Chiki and Muhammed Nemil.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-23-1.webp',
+    heroImageAlt: "Indian football players contesting possession during a floodlit league match",
+    heroImageCaption: "Editorial illustration of an Indian Super League football match between orange-and-blue and green-clad teams. It is not a photograph from the fixture. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "FC Goa defeated Mohun Bagan Super Giant 2–1 in the ISL on 22 December, with goals from Chiki and Muhammed Nemil.",
+    tableOfContents: [
+      { id: "goa-made-the-early-pressure-count", label: "Goa made the early pressure count" },
+      { id: "a-late-push-was-not-enough-for-bagan", label: "A late push was not enough for Bagan" },
+      { id: "what-comes-next", label: "What comes next?" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="goa-made-the-early-pressure-count">Goa made the early pressure count</h2>
+      <p>FC Goa finished their 2026 calendar with a 2–1 win over Mohun Bagan Super Giant in the Indian Super League.</p>
+      <p>Chiki opened the scoring in the seventh minute, and Muhammed Nemil doubled the lead in first-half stoppage time.</p>
+      <p>Goa’s quick start gave the home side a cushion, but the match was far from settled. Dejan Dražić pulled one back for Mohun Bagan in the 51st minute, setting up a tense second half.</p>
+      <h2 id="a-late-push-was-not-enough-for-bagan">A late push was not enough for Bagan</h2>
+      <p>Mohun Bagan searched for an equaliser, but Goa defended their advantage. The visitors’ task became harder when captain Subhasish Bose was sent off late in the match.</p>
+      <p>The result moved Goa to 18 points from 10 matches, while Mohun Bagan remained on 20 points from 11 games, according to the match report. The result also extended Bagan’s winless run to four matches.</p>
+      <h2 id="what-comes-next">What comes next?</h2>
+      <p>Goa will take confidence from closing the year with a home win, while Mohun Bagan will want to use the break to reset and improve their consistency. One result does not decide the season, but dropped points can matter in a tight league table.</p>
+      <p>Both teams return in January. Goa are scheduled to face East Bengal on 9 January, while Mohun Bagan are set to meet Kerala Blasters on 10 January.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>FC Goa defeated Mohun Bagan Super Giant 2–1 on 22 December.</li>
+        <li>Chiki scored in the seventh minute and Muhammed Nemil added a goal in first-half stoppage time.</li>
+        <li>Dejan Dražić pulled one back early in the second half.</li>
+        <li>Mohun Bagan captain Subhasish Bose was sent off late in the match.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Official Indian Super League match centre, 22 Dec 2026: <a href="https://www.indiansuperleague.com/matchcentre/194697" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.indiansuperleague.com</a></li>
+        <li>IANS, 22 Dec 2026: <a href="https://ianslive.in/isl-202627-fc-goa-prevail-over-mohun-bagan-2-1-to-tighten-title-race--20261222225944" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'punjab-overall-champions-70th-national-school-games-2026',
+    title: "Punjab Crowned Overall Champion at the 70th National School Games",
+    shortTitle: "Punjab Crowned Overall Champion at the 70th National...",
+    metaTitle: "Punjab Win Overall Title at 70th National School Games with 12 Medals",
+    metaDescription: "Punjab topped the 70th National School Games in Ludhiana with 12 medals, including gold in girls’ hockey, boys’ handball and girls’ basketball.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-23-2.webp',
+    heroImageAlt: "School athletes celebrating a championship trophy after a multi-sport competition",
+    heroImageCaption: "Editorial illustration of school athletes celebrating a multi-sport championship trophy. It is not a photograph of the actual National School Games teams. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Punjab topped the 70th National School Games in Ludhiana with 12 medals, including gold in girls’ hockey, boys’ handball and girls’ basketball.",
+    tableOfContents: [
+      { id: "a-strong-finish-on-home-ground", label: "A strong finish on home ground" },
+      { id: "more-than-one-sport-delivered", label: "More than one sport delivered" },
+      { id: "why-school-competitions-matter", label: "Why school competitions matter" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-strong-finish-on-home-ground">A strong finish on home ground</h2>
+      <p>Punjab emerged overall champion as the 70th National School Games concluded in Ludhiana. The state’s athletes collected 12 medals—four gold, four silver and four bronze—across the competition.</p>
+      <p>The final push came through three title-winning performances: U-19 girls’ hockey, U-19 boys’ handball and U-17 girls’ basketball. Punjab also secured silver medals in two U-14 fencing categories.</p>
+      <h2 id="more-than-one-sport-delivered">More than one sport delivered</h2>
+      <p>The school games brought together teams from several states and featured hockey, handball, basketball and fencing. Punjab’s result was built across disciplines rather than resting on one team alone.</p>
+      <p>In girls’ hockey, Himachal Pradesh finished second and Odisha third. Delhi and Haryana followed Punjab in boys’ handball, while Tamil Nadu and Haryana completed the girls’ basketball podium.</p>
+      <h2 id="why-school-competitions-matter">Why school competitions matter</h2>
+      <p>School-level events are often where young athletes first experience structured national competition. They provide a chance to test skills, learn how to handle pressure and attract attention from coaches and state associations.</p>
+      <p>Punjab’s overall title is a proud result for its school-sport system. The next challenge is helping these athletes continue into district, state and national pathways while balancing education and training.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Punjab won the overall title at the 70th National School Games.</li>
+        <li>The state finished with 12 medals: four gold, four silver and four bronze.</li>
+        <li>Punjab won U-19 girls’ hockey, U-19 boys’ handball and U-17 girls’ basketball.</li>
+        <li>The event featured hockey, handball, basketball and fencing.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Tribune, 23 Dec 2026: <a href="https://www.tribuneindia.com/news/ludhiana/punjab-clinch-overall-trophy-at-70th-national-school-games/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.tribuneindia.com</a></li>
+        <li>Hindustan Times, 23 Dec 2026: <a href="https://www.hindustantimes.com/cities/chandigarh-news/national-school-games-punjab-clinch-overall-title-with-12-medal-haul-101797967534957.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.hindustantimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'ipl-2027-overseas-player-availability-scheduling',
+    title: "IPL 2027 Overseas Availability: Why Squad Depth Could Matter More Than Ever",
+    shortTitle: "IPL 2027 Overseas Availability: Why Squad Depth...",
+    metaTitle: "IPL 2027 Overseas Availability: Why Squad Depth Could Matter",
+    metaDescription: "Recent player decisions have highlighted the challenge of overlapping T20 leagues. IPL teams must plan overseas availability, replacement options and workl",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-22-3.webp',
+    heroImageAlt: "Cricket players training in separate team groups on a professional ground",
+    heroImageCaption: "Cricket players training in separate team groups on a professional ground; illustrative scene, not a photograph of actual IPL players.",
+    heroImageWidth: 345,
+    heroImageHeight: 434,
+    summary: "Recent player decisions have highlighted the challenge of overlapping T20 leagues. IPL teams must plan overseas availability, replacement options and workl",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>Player movement between T20 leagues is becoming a major talking point ahead of the 2027 season. Reports about players stepping away from IPL commitments for other franchise opportunities have highlighted how complicated availability planning can become.</p>
+      <p>For a franchise, the issue is not limited to auction price. A player who is unavailable, withdraws late or needs workload management can change the balance of an entire squad. Teams must consider contracts, international commitments, injury recovery and league schedules.</p>
+      <p>Strong squads are built with role coverage. If a team signs a specialist fast bowler, it should also have credible alternatives who can handle similar conditions. The same applies to finishers, wicketkeepers and spin options.</p>
+      <p>Replacement planning is not a sign of doubt in a player. It is sensible preparation for a long tournament in which injuries, form and scheduling can change quickly. Teams that build depth are less likely to be forced into rushed decisions.</p>
+      <p>Franchises can reduce uncertainty by setting out reporting dates, fitness assessments, withdrawal clauses and replacement procedures before the season begins. Clear communication also helps supporters understand the difference between a confirmed signing and a reported link.</p>
+      <p>The growth of T20 leagues gives players more options, but it asks teams to become smarter planners. The franchises that manage contracts, workload and squad depth well may gain an advantage over those relying only on star power.</p>
+      <p>IPL 2027 could be another season in which availability strategy matters almost as much as the auction itself.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters: <a href="https://www.reuters.com/sports/cricket/jansens-ipl-exit-disrupted-punjabs-plans-says-ponting-2026-12-19/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+        <li>The Indian Express: <a href="https://indianexpress.com/article/sports/cricket/ipl-has-never-been-challenged-like-this-ramiz-raja-on-ipl-psl-tussle-11016254/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'kkr-ipl-2027-ben-stokes-five-questions',
+    title: "KKR's Ben Stokes Era Begins: Five Questions Before IPL 2027",
+    shortTitle: "KKR's Ben Stokes Era Begins: Five Questions Before...",
+    metaTitle: "KKR's Ben Stokes Era Begins: Five Questions Before IPL 2027",
+    metaDescription: "Ben Stokes' appointment gives KKR a new direction. The bigger questions now concern leadership support, team balance, fitness and consistency.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-22-4.webp',
+    heroImageAlt: "Cricket player in purple kit walking onto a floodlit stadium field",
+    heroImageCaption: "Cricket player in purple kit walking onto a floodlit stadium field; illustrative image, not an official team photograph.",
+    heroImageWidth: 344,
+    heroImageHeight: 434,
+    summary: "Ben Stokes' appointment gives KKR a new direction. The bigger questions now concern leadership support, team balance, fitness and consistency.",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>KKR have confirmed Ben Stokes as captain for IPL 2027 after signing the England all-rounder for ₹14 crore.</p>
+      <p>It is a major decision for a franchise looking to return to the playoffs after missing out in the last two seasons.</p>
+      <p>The first question is how leadership responsibilities will be shared. A captain cannot manage every detail alone. KKR will need experienced players who can help with field settings, bowling plans and communication when the pressure rises.</p>
+      <p>The second question concerns Stokes&#x27; all-round role. He can influence games in more than one department, but the team must manage his workload. His batting position and bowling responsibilities should be planned around fitness, match-ups and conditions.</p>
+      <p>Third, KKR need a dependable middle order. T20 teams require players who can rebuild after early wickets, attack spin and finish strongly in the final overs. The best combination will depend on form and venue conditions.</p>
+      <p>Fourth, consistency must return. KKR have won the IPL three times, but previous titles do not guarantee a strong new campaign. A stable league-stage performance matters more than one memorable victory.</p>
+      <p>Finally, the team must handle expectations. Stokes is known for embracing pressure, but a captain&#x27;s success depends on how the whole group responds. Clear roles and calm decisions will be essential.</p>
+      <p>The 2027 season is scheduled to start on March 27. KKR have made their leadership choice; the next task is turning that decision into a balanced team capable of competing throughout the tournament.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>KKR official announcement: <a href="https://www.kkr.in/news/ben-stokes-to-captain-kolkata-knight-riders-in-tata-ipl-2027" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.kkr.in</a></li>
+        <li>Reuters: <a href="https://www.reuters.com/sports/cricket/kolkata-appoint-stokes-captain-ipl-2027-2026-12-21/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'vaibhav-sooryavanshi-india-home-debut-december-2026',
     title: "Vaibhav Sooryavanshi in the Spotlight: Could the Young Batter Get an India Home Debut?",
     shortTitle: "Vaibhav Sooryavanshi in the Spotlight: Could the...",
