@@ -22,6 +22,115 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'punjab-odisha-womens-hockey-national-final-2026',
+    title: "Punjab and Odisha Set Up Senior Women’s Hockey National Championship Final",
+    shortTitle: "Punjab and Odisha Set Up Senior Women’s Hockey...",
+    metaTitle: "Punjab vs Odisha: Senior Women’s National Hockey Final Set for December 27",
+    metaDescription: "Punjab and Odisha reached the 16th Hockey India Senior Women National Championship final after semi-final wins in Kolkata on December 25.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-26-1.webp',
+    heroImageAlt: "Illustrative women hockey players contesting the ball on a blue artificial turf",
+    heroImageCaption: "Editorial hockey illustration representing the women’s national championship; not a photograph of the Punjab or Odisha teams.",
+    heroImageWidth: 355,
+    heroImageHeight: 443,
+    summary: "Punjab and Odisha reached the 16th Hockey India Senior Women National Championship final after semi-final wins in Kolkata on December 25.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "two-different-routes-to-the-final", label: "Two different routes to the final" },
+      { id: "odisha-hold-their-nerve-in-the-shoot-out", label: "Odisha hold their nerve in the shoot-out" },
+      { id: "a-title-match-with-contrasting-strengths", label: "A title match with contrasting strengths" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial hockey illustration representing the women’s national championship; not a photograph of the Punjab or Odisha teams.</p>
+      <h2 id="two-different-routes-to-the-final">Two different routes to the final</h2>
+      <p>Punjab and Odisha will meet in the final of the 16th Hockey India Senior Women National Championship after winning their semi-finals in Kolkata. Punjab defeated Madhya Pradesh 2-0, while Odisha advanced after a shoot-out against Maharashtra.</p>
+      <p>Punjab’s breakthrough came in the 41st minute when Priyanka Dogra scored a field goal. Sukhveer Kaur added the second in the 55th minute to secure the result and a place in the title match.</p>
+      <h2 id="odisha-hold-their-nerve-in-the-shoot-out">Odisha hold their nerve in the shoot-out</h2>
+      <p>The second semi-final was a much tighter contest. Odisha and Maharashtra could not find a goal in regulation time, so the match went to a shoot-out, where Odisha won 2-0.</p>
+      <p>Odisha had already shown resilience in the quarter-finals, knocking out defending champions Jharkhand 3-2.</p>
+      <p>Their route to the final has included both a close knockout win and a disciplined defensive performance in the semi-final.</p>
+      <h2 id="a-title-match-with-contrasting-strengths">A title match with contrasting strengths</h2>
+      <p>Punjab arrive after scoring twice in regulation time, while Odisha have shown they can stay organised through a tense match and handle a shoot-out. That contrast could make the final an engaging contest.</p>
+      <p>The championship concludes on December 27 at the Vivekananda Yuba Bharati Hockey Stadium in Kolkata. The teams will be playing for a national title, but the tournament also offers important competitive experience for players across the domestic hockey pathway.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Punjab beat Madhya Pradesh 2-0 in the first semi-final.</li>
+        <li>Odisha defeated Maharashtra 2-0 in a shoot-out after 60 minutes without a goal.</li>
+        <li>The final is scheduled for December 27 in Kolkata.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://ianslive.in/16th-hockey-india-sr-women-national-cship-2026-punjab-and-odisha-reach-final--20261225204122" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">ianslive.in</a></li>
+        <li>Hockey India / IANS – Semi-final report: <a href="https://www.theweek.in/wire-updates/sports/2026/12/25/punjab-odisha-reach-final-of-women-s-hockey-nationals.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.theweek.in</a></li>
+        <li>The Week – PTI match details: <a href="https://newsonair.gov.in/category/sports/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">newsonair.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'kshitij-naveed-kaul-two-shot-lead-tata-open-2026',
+    title: "Kshitij Naveed Kaul Surges into Two-Shot Lead at Tata Open 2026",
+    shortTitle: "Kshitij Naveed Kaul Surges into Two-Shot Lead at...",
+    metaTitle: "Kshitij Naveed Kaul Takes Two-Shot Lead at Tata Open 2026",
+    metaDescription: "Kshitij Naveed Kaul fired an eight-under 63 to lead the Tata Open 2026 by two shots at 20- under 193 after round three in Jamshedpur.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-26-2.webp',
+    heroImageAlt: "Illustrative golfer completing a tee shot on a green golf course",
+    heroImageCaption: "Editorial golf illustration; not a photograph of Kshitij Naveed Kaul or the Tata Open course.",
+    heroImageWidth: 355,
+    heroImageHeight: 443,
+    summary: "Kshitij Naveed Kaul fired an eight-under 63 to lead the Tata Open 2026 by two shots at 20- under 193 after round three in Jamshedpur.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-big-moving-day-in-jamshedpur", label: "A big moving day in Jamshedpur" },
+      { id: "sharma-and-sandhu-remain-in-pursuit", label: "Sharma and Sandhu remain in pursuit" },
+      { id: "the-final-round-challenge", label: "The final round challenge" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial golf illustration; not a photograph of Kshitij Naveed Kaul or the Tata Open course.</p>
+      <h2 id="a-big-moving-day-in-jamshedpur">A big moving day in Jamshedpur</h2>
+      <p>Kshitij Naveed Kaul produced an eight-under 63 in the third round of the Tata Open 2026 to take a two-shot lead.</p>
+      <p>The Delhi golfer moved from four shots behind overnight to 20-under 193 after three rounds at the Golmuri and Beldih courses.</p>
+      <p>Kaul made four consecutive birdies from the second to the fifth hole and added an eagle at the par-five ninth. The fast start helped him turn the tournament around and put him in control heading into the final round.</p>
+      <h2 id="sharma-and-sandhu-remain-in-pursuit">Sharma and Sandhu remain in pursuit</h2>
+      <p>Chandigarh’s Shubhankar Sharma, who began the day as leader, shot a two-under 69 to sit second at 18-under 195. Defending champion Yuvraj Sandhu carded a five-under 66 and moved into third at 13-under 200.</p>
+      <p>The Tata Open is the fifth event of the 2026–27 DP World Professional Golf Tour of India season. The tournament’s two-course format adds another layer of strategy, particularly for the leading groups in the final rounds.</p>
+      <h2 id="the-final-round-challenge">The final round challenge</h2>
+      <p>Kaul is a five-time PGTI winner, so he has experience of competing in the closing stages of tournaments. But a two-shot advantage is not decisive in golf, especially when several players are capable of producing a low round.</p>
+      <p>The final day will test patience as much as shot-making. Keeping the ball in play, avoiding costly mistakes and converting birdie chances will decide whether Kaul can turn his third-round surge into the title.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Kaul shot 63 to reach 20-under 193 after three rounds.</li>
+        <li>Shubhankar Sharma was second on 18-under, while defending champion Yuvraj Sandhu was third.</li>
+        <li>The ₹2 crore tournament is being played across Golmuri and Beldih golf courses.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://www.tribuneindia.com/news/sports/kshitij-naveed-kaul-fires-63-to-take-two-shot-lead-at-tata-open-2026/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.tribuneindia.com</a></li>
+        <li>The Tribune – Round-three leaderboard: <a href="https://ianslive.in/index.php?param=news%2F-700249" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'fc-goa-beat-mohun-bagan-2-1-isl-december-2026',
     title: "FC Goa Beat Mohun Bagan 2–1 to Close 2026 with a Statement ISL Win",
     shortTitle: "FC Goa Beat Mohun Bagan 2–1 to Close 2026 with a...",
