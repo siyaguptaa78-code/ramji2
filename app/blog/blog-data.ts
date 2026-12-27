@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'nehal-wadhera-kkr-middle-order-role-ipl-2027',
+    title: "Not a Finisher: Why KKR Want Nehal Wadhera to Strengthen the Middle Order in IPL 2027",
+    shortTitle: "Not a Finisher: Why KKR Want Nehal Wadhera to...",
+    metaTitle: "Nehal Wadhera’s KKR Role for IPL 2027: Middle- Order Plan Explained",
+    metaDescription: "KKR coach Abhishek Nayar says Nehal Wadhera is planned as a flexible middle-order batter, not a specialist finisher, for IPL 2027.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-27-1.webp',
+    heroImageAlt: "Illustrative image of a cricket coach discussing batting with a young player",
+    heroImageCaption: "Editorial illustration of a coach and batter; the people shown are not Abhishek Nayar or Nehal Wadhera.",
+    heroImageWidth: 382,
+    heroImageHeight: 382,
+    summary: "KKR coach Abhishek Nayar says Nehal Wadhera is planned as a flexible middle-order batter, not a specialist finisher, for IPL 2027.",
+    tableOfContents: [
+      { id: "kkr-have-already-thought-about-his-role", label: "KKR have already thought about his role" },
+      { id: "rinku-and-ramandeep-remain-the-finishers", label: "Rinku and Ramandeep remain the finishers" },
+      { id: "a-proven-ipl-player-with-room-to-grow", label: "A proven IPL player with room to grow" },
+      { id: "the-role-will-be-judged-by-impact-not-ju", label: "The role will be judged by impact, not just position" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="kkr-have-already-thought-about-his-role">KKR have already thought about his role</h2>
+      <p>Kolkata Knight Riders are not bringing Nehal Wadhera into IPL 2027 without a plan. Head coach Abhishek Nayar has said the left-hander is expected to strengthen the middle order rather than take on the specialist finisher’s job.</p>
+      <p>The distinction matters because teams often need different skills at different stages of an innings. KKR want Wadhera’s flexibility to help them navigate the middle overs, while established finishers handle the final push.</p>
+      <h2 id="rinku-and-ramandeep-remain-the-finishers">Rinku and Ramandeep remain the finishers</h2>
+      <p>Nayar has pointed to Rinku Singh and Ramandeep Singh as the players KKR trust for finishing responsibilities.</p>
+      <p>Wadhera, meanwhile, can be moved around the order depending on the match situation and the bowling attack.</p>
+      <p>That gives the coaching staff more options. A left-hander who can adapt to different positions can help break up bowling match-ups and provide stability if early wickets fall.</p>
+      <h2 id="a-proven-ipl-player-with-room-to-grow">A proven IPL player with room to grow</h2>
+      <p>KKR’s official squad announcement listed Wadhera as its biggest Indian buy at ₹6 crore. The 26-year-old has 784 runs in 44 IPL matches at a strike rate of 140, with four half-centuries. His best season came in 2025, when he scored 369 runs in 16 matches.</p>
+      <p>Those numbers suggest he is not arriving as an unknown prospect. The move is more about giving him a defined role in a new environment and seeing how he can influence a title challenge.</p>
+      <h2 id="the-role-will-be-judged-by-impact-not-ju">The role will be judged by impact, not just position</h2>
+      <p>Middle-order value is not measured only by how many boundaries a batter hits. It also includes reading the situation, rotating strike, rebuilding after wickets and accelerating when the platform is set.</p>
+      <p>If Wadhera can deliver those skills consistently, KKR will have gained a useful piece of flexibility. The real test will come when the IPL season begins and the team has to make decisions under match pressure.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>KKR bought Nehal Wadhera for ₹6 crore at the IPL 2027 auction.</li>
+        <li>Coach Abhishek Nayar sees him as a flexible middle-order option rather than a designated finisher.</li>
+        <li>Nayar named Rinku Singh and Ramandeep Singh as players trusted for finishing roles.</li>
+        <li>Wadhera has 784 IPL runs in 44 matches, according to KKR’s squad announcement.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India, 27 December 2026: <a href="https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/not-a-finisher-head-coach-abhishek-nayar-reveals-kkrs-specific-plan-for-nehal-wadhera/articleshow/137081221.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        <li>KKR official squad announcement Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://www.kkr.in/news/ben-stokes-nehal-wadhera-add-firepower-to-kkr-squad-as-they-gear-up-for-tata-ipl-2027" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.kkr.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'uday-saharan-196-record-18-sixes-vijay-hazare-trophy-2026',
+    title: "Uday Saharan’s 196: 18 Sixes, a Vijay Hazare Record and a Big IPL 2027 Statement",
+    shortTitle: "Uday Saharan’s 196: 18 Sixes, a Vijay Hazare Record...",
+    metaTitle: "Uday Saharan Hits 196 with Record 18 Sixes in Vijay Hazare Trophy",
+    metaDescription: "Uday Saharan smashed 196 off 107 balls with a record 18 sixes against Goa, helping Punjab post 410 and continuing his outstanding Vijay Hazare Trophy season.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-27-2.webp',
+    heroImageAlt: "Illustrative image of a batter playing an attacking cricket shot in a stadium",
+    heroImageCaption: "Editorial cricket illustration; the batter shown is not Uday Saharan.",
+    heroImageWidth: 383,
+    heroImageHeight: 382,
+    summary: "Uday Saharan smashed 196 off 107 balls with a record 18 sixes against Goa, helping Punjab post 410 and continuing his outstanding Vijay Hazare Trophy season.",
+    tableOfContents: [
+      { id: "four-runs-short-but-firmly-in-the-record", label: "Four runs short, but firmly in the record books" },
+      { id: "punjab-turned-the-knock-into-a-huge-team", label: "Punjab turned the knock into a huge team total" },
+      { id: "the-ipl-connection-adds-another-layer", label: "The IPL connection adds another layer" },
+      { id: "why-this-season-matters", label: "Why this season matters" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="four-runs-short-but-firmly-in-the-record">Four runs short, but firmly in the record books</h2>
+      <p>Uday Saharan came within touching distance of a double century on Sunday, but his 196-run innings was historic all the same. The Punjab captain struck 18 sixes and seven fours from 107 balls against Goa in the Vijay Hazare Trophy 2026–27.</p>
+      <p>Those 18 sixes set a new record for the most maximums in a single innings in the tournament, moving past the previous mark of 17. Saharan was dismissed four runs short of 200, but the damage had already been done.</p>
+      <h2 id="punjab-turned-the-knock-into-a-huge-team">Punjab turned the knock into a huge team total</h2>
+      <p>Saharan’s innings helped Punjab reach 410/6 in their 50 overs. Goa were then dismissed for 133, giving Punjab a 277-run victory in the Group C contest.</p>
+      <p>The performance was not an isolated burst. Across his first six innings of the tournament, Saharan had scores of 85, 117, 162, 58, 92 and 196. That consistency placed him at the top of the run chart with 710 runs.</p>
+      <h2 id="the-ipl-connection-adds-another-layer">The IPL connection adds another layer</h2>
+      <p>Lucknow Super Giants signed Saharan for ₹6.40 crore at the IPL 2027 mini-auction, giving the former India Under-19 captain his first IPL contract. His domestic form now gives the franchise another reason to look forward to his arrival.</p>
+      <p>One big innings does not guarantee an IPL role, of course. The next step is to carry his scoring range, strike rotation and ability to handle different bowling attacks into the franchise environment.</p>
+      <h2 id="why-this-season-matters">Why this season matters</h2>
+      <p>Saharan has shown that he can build an innings and accelerate sharply when the situation allows. That combination is valuable in one-day cricket, where a batter must manage the middle overs without losing the ability to finish strongly.</p>
+      <p>Punjab will want the same consistency as the knockout stage approaches. For Saharan, the challenge is to keep converting starts into match-shaping contributions.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Saharan scored 196 from 107 balls against Goa on December 27.</li>
+        <li>His innings included 18 sixes and seven fours, a new Vijay Hazare Trophy innings record for sixes.</li>
+        <li>Punjab posted 410/6 and beat Goa by 277 runs.</li>
+        <li>He had 710 runs after six innings and was bought by Lucknow Super Giants for ₹6.40 crore at the IPL 2027 auction.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Wisden match report, 27 December 2026: <a href="https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/lsg-recruit-uday-saharan-breaks-vijay-hazare-trophy-record-with-whirlwind-196-off-107" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.wisden.com</a></li>
+        <li>India Today match report: <a href="https://www.indiatoday.in/amp/sports/cricket/story/uday-saharan-196-record-18-sixes-punjab-goa-vijay-hazare-trophy-3069594-2026-12-27" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.indiatoday.in</a></li>
+        <li>Hindustan Times analysis Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://www.hindustantimes.com/cricket/vijay-hazare-trophy-uday-saharan-s-white-ball-transformation-pays-rich-dividends-101798381613443.html" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.hindustantimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'punjab-odisha-womens-hockey-national-final-2026',
     title: "Punjab and Odisha Set Up Senior Women’s Hockey National Championship Final",
     shortTitle: "Punjab and Odisha Set Up Senior Women’s Hockey...",
