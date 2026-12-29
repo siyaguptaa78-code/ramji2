@@ -22,6 +22,116 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'hardik-pandya-fitness-update-punjab-kings-ipl-2027',
+    title: "Hardik Pandya’s IPL 2027 Fitness Question: What Punjab Kings Need to Know Before the Season",
+    shortTitle: "Hardik Pandya’s IPL 2027 Fitness Question: What...",
+    metaTitle: "Hardik Pandya Fitness Update: Is IPL 2027 with Punjab Kings in Doubt?",
+    metaDescription: "Hardik Pandya’s fitness is under scrutiny ahead of IPL 2027 after reports said he needs more time to bowl a full spell. No official withdrawal has been announced.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-28-1.webp',
+    heroImageAlt: "All-round cricket player training with a ball in a professional practice facility",
+    heroImageCaption: "Generic AI-generated cricket training illustration; not a photograph of Hardik Pandya or his rehabilitation.",
+    heroImageWidth: 385,
+    heroImageHeight: 384,
+    summary: "Hardik Pandya’s fitness is under scrutiny ahead of IPL 2027 after reports said he needs more time to bowl a full spell. No official withdrawal has been announced.",
+    tableOfContents: [
+      { id: "a-fitness-story-punjab-fans-will-follow", label: "A fitness story Punjab fans will follow" },
+      { id: "what-the-latest-reports-say", label: "What the latest reports say" },
+      { id: "why-his-role-matters-to-punjab", label: "Why his role matters to Punjab" },
+      { id: "the-next-few-weeks-are-important", label: "The next few weeks are important" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-fitness-story-punjab-fans-will-follow">A fitness story Punjab fans will follow</h2>
+      <p>Punjab Kings’ plans for IPL 2027 have gained an important question mark: when will Hardik Pandya be ready to return to competitive cricket? The India all-rounder joined the franchise in a high-profile trade from Mumbai Indians, but fresh reports have raised doubts about his readiness.</p>
+      <p>The concern is not simply whether he can bat. His value as an all-rounder depends on being able to contribute with the ball as well.</p>
+      <h2 id="what-the-latest-reports-say">What the latest reports say</h2>
+      <p>Reports published on December 28 said Pandya may need around three more weeks to reach the fitness level required to bowl a full 10-over spell. That has led to speculation about his availability for the upcoming IPL season.</p>
+      <p>However, there has been no official announcement confirming that he will miss IPL 2027. His participation should be described as uncertain rather than ruled out.</p>
+      <h2 id="why-his-role-matters-to-punjab">Why his role matters to Punjab</h2>
+      <p>Punjab Kings will want a balanced XI with enough batting depth and bowling options. A fully fit Hardik can provide both, allowing the team to adjust combinations depending on conditions and opposition.</p>
+      <p>If he is unavailable or restricted, the team may need to rethink its balance. That is why the timing of his recovery will matter to the coaching staff.</p>
+      <h2 id="the-next-few-weeks-are-important">The next few weeks are important</h2>
+      <p>Returning from a long break is about more than completing one training session. Players need to build workload gradually, regain match rhythm and prove they can repeat high-intensity efforts without setbacks.</p>
+      <p>Supporters should wait for verified updates rather than treating speculation as confirmation.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Hardik Pandya moved from Mumbai Indians to Punjab Kings in a high-profile trade involving Arshdeep Singh.</li>
+        <li>Reports on December 28 said he may need additional time to reach the bowling workload required for a full spell.</li>
+        <li>He has not played competitive cricket since the 2026 IPL season, according to current reports.</li>
+        <li>No official announcement has confirmed that he will miss IPL 2027.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>SportsDunia report, 28 December 2026: <a href="https://www.sportsdunia.com/ipl-news/will-hardik-pandya-play-ipl-2027-latest-update" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.sportsdunia.com</a></li>
+        <li>News24 report, 28 December 2026: <a href="https://news24online.com/sports/hardik-pandya-fitness-update-ipl-2027-participation-in-doubt-punjab-kings/966665/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">news24online.com</a></li>
+        <li>Official IPL auction information: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.iplt20.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'matheesha-pathirana-28-crore-ipl-2027-auction-record',
+    title: "₹28 Crore for Matheesha Pathirana: Why Mumbai Indians Made the Biggest IPL Auction Bid Ever",
+    shortTitle: "₹28 Crore for Matheesha Pathirana: Why Mumbai...",
+    metaTitle: "Matheesha Pathirana ₹28 Crore: IPL 2027 Auction Record Explained",
+    metaDescription: "Mumbai Indians bought Matheesha Pathirana for a record ₹28 crore at the IPL 2027 auction. Here is why the bid matters and how the overseas fee cap works.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-28-2.webp',
+    heroImageAlt: "Fast bowler delivering a ball under stadium floodlights",
+    heroImageCaption: "Generic AI-generated fast-bowling illustration; not a photograph of Matheesha Pathirana.",
+    heroImageWidth: 384,
+    heroImageHeight: 384,
+    summary: "Mumbai Indians bought Matheesha Pathirana for a record ₹28 crore at the IPL 2027 auction. Here is why the bid matters and how the overseas fee cap works.",
+    tableOfContents: [
+      { id: "a-new-record-at-the-ipl-auction", label: "A new record at the IPL auction" },
+      { id: "why-franchises-value-his-skill-set", label: "Why franchises value his skill set" },
+      { id: "the-pressure-now-shifts-to-performance", label: "The pressure now shifts to performance" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-new-record-at-the-ipl-auction">A new record at the IPL auction</h2>
+      <p>Mumbai Indians made the headline signing of the IPL 2027 auction by securing Sri Lankan fast bowler Matheesha Pathirana for ₹28 crore. The bid set a new record for the highest price paid for a player at an IPL auction.</p>
+      <p>It moved past the ₹27 crore Lucknow Super Giants paid for Rishabh Pant at the 2025 mega auction. Pathirana’s slingy action and ability to bowl at the death made him one of the most discussed names in the auction room.</p>
+      <h2 id="why-franchises-value-his-skill-set">Why franchises value his skill set</h2>
+      <p>Death bowling is one of the toughest jobs in T20 cricket. A bowler must defend runs against batters who are prepared to attack almost every delivery, often using yorkers, slower balls and changes of angle.</p>
+      <p>Pathirana has built a reputation for an unusual release point and a difficult-to-pick action. Mumbai will hope he can become a key option in the final overs.</p>
+      <p>The ₹28 crore bid is not the same as the player’s fee Under the overseas-player fee rules for a mini-auction, the maximum amount an overseas player can earn is capped. Reporting on the auction says Pathirana’s payable fee is limited to ₹18 crore, even though Mumbai’s winning bid was ₹28 crore.</p>
+      <p>The distinction matters because the auction purse is charged the full bid, while the player’s actual fee is governed by the applicable cap.</p>
+      <h2 id="the-pressure-now-shifts-to-performance">The pressure now shifts to performance</h2>
+      <p>A record price creates attention, but it does not guarantee wickets. Pathirana will need to stay fit, adapt to different pitches and execute his plans against batters who will study his action.</p>
+      <p>For Mumbai Indians, the signing is a major investment in a specialist role. The real verdict will come during the season.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Mumbai Indians signed Matheesha Pathirana for a record ₹28 crore.</li>
+        <li>The bid surpassed Rishabh Pant’s previous ₹27 crore auction record.</li>
+        <li>Overseas-player fee rules cap Pathirana’s payable amount at ₹18 crore for this mini-auction.</li>
+        <li>The franchise’s auction purse is reduced by the full winning bid.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Official IPL 2027 auction overview: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.iplt20.com</a></li>
+        <li>Cricbuzz auction report: <a href="https://www.cricbuzz.com/cricket-news/141306/mi-make-pathirana-most-expensive-ipl-buy-at-inr-28-cr" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.cricbuzz.com</a></li>
+        <li>Reuters auction report: <a href="https://www.reuters.com/sports/cricket/sri-lankas-pathirana-breaks-ipl-auction-record-kolkata-snare-stokes-2026-12-16/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'nehal-wadhera-kkr-middle-order-role-ipl-2027',
     title: "Not a Finisher: Why KKR Want Nehal Wadhera to Strengthen the Middle Order in IPL 2027",
     shortTitle: "Not a Finisher: Why KKR Want Nehal Wadhera to...",
