@@ -22,6 +22,106 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'brisbane-heat-adelaide-strikers-three-run-bbl-win',
+    title: "Brisbane Heat Snatch Last-Ball BBL Thriller to Move Top of the Table",
+    shortTitle: "Brisbane Heat Snatch Last-Ball BBL Thriller to Move...",
+    metaTitle: "Brisbane Heat Beat Adelaide Strikers by 3 Runs in BBL Thriller",
+    metaDescription: "Brisbane Heat defended 198 to beat Adelaide Strikers by three runs at the Gabba, moving to the top of the Big Bash League table.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-29-1.webp',
+    heroImageAlt: "Editorial illustration of two T20 cricket teammates celebrating under stadium lights",
+    heroImageCaption: "AI-generated editorial illustration; it is not a photograph from the Brisbane Heat–Adelaide Strikers match.",
+    heroImageWidth: 395,
+    heroImageHeight: 395,
+    summary: "Brisbane Heat defended 198 to beat Adelaide Strikers by three runs at the Gabba, moving to the top of the Big Bash League table.",
+    tableOfContents: [
+      { id: "a-finish-that-went-down-to-the-final-bal", label: "A finish that went down to the final ball" },
+      { id: "adelaide-s-late-charge", label: "Adelaide’s late charge" },
+      { id: "why-the-result-matters", label: "Why the result matters" },
+      { id: "the-lesson-from-the-final-over", label: "The lesson from the final over" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-finish-that-went-down-to-the-final-bal">A finish that went down to the final ball</h2>
+      <p>Brisbane Heat edged Adelaide Strikers by three runs in a dramatic Big Bash League match at the Gabba on 29 December. The Heat posted 198/8, and Adelaide came close to pulling off the chase before the final two deliveries changed everything.</p>
+      <h2 id="adelaide-s-late-charge">Adelaide’s late charge</h2>
+      <p>Mark Chapman kept Adelaide in the contest with an unbeaten 79. With four runs required from the last two balls, the Strikers still had a chance to take the match away from Brisbane. Tom Curran held his nerve, delivering two dot balls to seal the win.</p>
+      <h2 id="why-the-result-matters">Why the result matters</h2>
+      <p>The victory gave Brisbane Heat consecutive wins and lifted them to the top of the BBL standings at that stage.</p>
+      <p>Tight finishes can have a major impact in a short league campaign, where points and net run rate quickly shape the playoff picture.</p>
+      <h2 id="the-lesson-from-the-final-over">The lesson from the final over</h2>
+      <p>Brisbane’s result was built on staying calm under pressure. Adelaide had done enough to keep the chase alive, but the Heat executed the final deliveries when the match was on the line.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Brisbane Heat scored 198/8 before restricting Adelaide Strikers to 195/8.</li>
+        <li>Adelaide needed four runs from the final two balls but failed to score.</li>
+        <li>Mark Chapman made 79 not out for Adelaide; Brisbane moved to the top of the BBL standings.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ABC News – match report: <a href="https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.abc.net.au</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'abhishek-dalhor-42-off-12-majhi-mumbai-ispl-win',
+    title: "Abhishek Dalhor’s 12-Ball Blitz Powers Majhi Mumbai to Another ISPL Win",
+    shortTitle: "Abhishek Dalhor’s 12-Ball Blitz Powers Majhi Mumbai...",
+    metaTitle: "Abhishek Dalhor 42 off 12 Powers Majhi Mumbai in ISPL Season 4",
+    metaDescription: "Abhishek Dalhor smashed 42 off 12 balls as Majhi Mumbai beat Ahmedabad Lions by three wickets in ISPL Season 4.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2026-12-29-2.webp',
+    heroImageAlt: "Editorial illustration of a street-cricket batter striking an attacking shot under stadium lights",
+    heroImageCaption: "AI-generated editorial illustration; it does not show Abhishek Dalhor or the actual ISPL match.",
+    heroImageWidth: 395,
+    heroImageHeight: 394,
+    summary: "Abhishek Dalhor smashed 42 off 12 balls as Majhi Mumbai beat Ahmedabad Lions by three wickets in ISPL Season 4.",
+    tableOfContents: [
+      { id: "a-short-innings-with-a-big-impact", label: "A short innings with a big impact" },
+      { id: "mumbai-s-bowlers-set-up-the-chase", label: "Mumbai’s bowlers set up the chase" },
+      { id: "dalhor-changed-the-tempo", label: "Dalhor changed the tempo" },
+      { id: "why-this-format-keeps-producing-moments", label: "Why this format keeps producing moments" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-short-innings-with-a-big-impact">A short innings with a big impact</h2>
+      <p>Abhishek Dalhor produced one of the standout cameos of the Indian Street Premier League season, scoring 42 from only 12 balls for Majhi Mumbai against Ahmedabad Lions. His hitting helped Mumbai complete a three-wicket win in a match that moved quickly from the first over.</p>
+      <h2 id="mumbai-s-bowlers-set-up-the-chase">Mumbai’s bowlers set up the chase</h2>
+      <p>Ahmedabad Lions were restricted to 79/8 from their 10 overs. Vijay Pawle took 3/15, while Bunty Patel and Aayush Kaser picked up two wickets apiece. The total looked manageable, but Mumbai still needed a spark after losing early wickets.</p>
+      <h2 id="dalhor-changed-the-tempo">Dalhor changed the tempo</h2>
+      <p>Mumbai slipped to 36/4 before Dalhor attacked the bowling and shifted the pressure back onto Ahmedabad. His 12-ball 42 gave the chase its momentum, and Dipesh Mali finished the job with a six off his only delivery as Mumbai reached 84/7 in 6.3 overs.</p>
+      <h2 id="why-this-format-keeps-producing-moments">Why this format keeps producing moments</h2>
+      <p>The short-ten-over structure rewards players who can make an immediate impact. Dalhor’s innings showed how one explosive passage can decide a match, while Mumbai’s bowling effort underlined that low totals still require discipline in the field.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Majhi Mumbai beat Ahmedabad Lions by three wickets in an ISPL Season 4 match.</li>
+        <li>Dalhor smashed 42 runs from 12 balls to change the chase in a hurry.</li>
+        <li>Mumbai reached 84/7 in 6.3 overs after restricting Ahmedabad to 79/8 in 10 overs.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Star Sports – official match highlights: <a href="https://www.youtube.com/watch?v=xhpl5hYkjks" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.youtube.com</a></li>
+        <li>Times of India – match report: <a href="https://timesofindia.indiatimes.com/sports/cricket/news/ispl-abhishek-dalhors-12-ball-42-powers-majhi-mumbai-to-win/articleshow/137096155.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'hardik-pandya-fitness-update-punjab-kings-ipl-2027',
     title: "Hardik Pandya’s IPL 2027 Fitness Question: What Punjab Kings Need to Know Before the Season",
     shortTitle: "Hardik Pandya’s IPL 2027 Fitness Question: What...",
