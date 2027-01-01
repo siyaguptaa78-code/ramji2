@@ -22,6 +22,106 @@ export interface BlogPost {
 
 export const RAMJI2_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'mitchell-starc-odi-retirement-after-2027-world-cup',
+    title: "Mitchell Starc Hints at ODI Retirement After 2027 World Cup, Keeps Tests as Priority",
+    shortTitle: "Mitchell Starc Hints at ODI Retirement After 2027...",
+    metaTitle: "Mitchell Starc Hints at ODI Retirement After 2027 World Cup",
+    metaDescription: "Mitchell Starc says he does not expect to play international white-ball cricket after the 2027 ODI World Cup, while keeping Test cricket as his priority.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2027-01-01-1.webp',
+    heroImageAlt: "Left-arm fast bowler delivering a cricket ball in a professional practice net",
+    heroImageCaption: "AI-generated editorial illustration of a fast-bowling practice session; it is not a photograph of Mitchell Starc.",
+    heroImageWidth: 349,
+    heroImageHeight: 441,
+    summary: "Mitchell Starc says he does not expect to play international white-ball cricket after the 2027 ODI World Cup, while keeping Test cricket as his priority.",
+    tableOfContents: [
+      { id: "a-possible-end-to-one-chapter", label: "A possible end to one chapter" },
+      { id: "tests-remain-the-priority", label: "Tests remain the priority" },
+      { id: "a-key-figure-for-australia", label: "A key figure for Australia" },
+      { id: "what-it-means-for-the-ipl-and-franchise-", label: "What it means for the IPL and franchise cricket" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-possible-end-to-one-chapter">A possible end to one chapter</h2>
+      <p>Mitchell Starc has suggested that he may step away from international white-ball cricket after the 2027 ODI World Cup. Australia will defend their title at the tournament, scheduled in South Africa, Zimbabwe and Namibia later this year.</p>
+      <h2 id="tests-remain-the-priority">Tests remain the priority</h2>
+      <p>Starc has already retired from T20 internationals. Speaking on New Year’s Day, he said he does not expect to continue playing white-ball cricket after the World Cup if he makes the squad, while stressing that he has not put a timeline on his Test career.</p>
+      <h2 id="a-key-figure-for-australia">A key figure for Australia</h2>
+      <p>The left-arm fast bowler has been one of Australia’s leading pace options across formats. His ability to swing the new ball and deliver at the death has made him a major part of the team’s white-ball success, including their previous World Cup campaigns.</p>
+      <h2 id="what-it-means-for-the-ipl-and-franchise-">What it means for the IPL and franchise cricket</h2>
+      <p>An international ODI retirement would not automatically mean the end of Starc’s franchise career. His comments were about international white-ball cricket, and he has not announced a decision on future domestic or franchise commitments.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Starc has indicated the 2027 ODI World Cup could be his final white-ball international tournament.</li>
+        <li>He retired from T20 internationals in 2025.</li>
+        <li>The 36-year-old says Test cricket remains his priority and he has not set a date to retire from the format.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ABC News – Starc’s white-ball plans: <a href="https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.abc.net.au</a></li>
+        <li>Reuters – Starc injury and retirement comments: <a href="https://www.reuters.com/sports/cricket/australias-starc-faces-race-against-time-ahead-of-fourth-test-against-new-zealand-2027-01-01/" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'sports-ministry-meeting-ipl-franchises-january-13-2027',
+    title: "Sports Ministry to Meet All 10 IPL Franchises on January 13 to Discuss Growth of Other Leagues",
+    shortTitle: "Sports Ministry to Meet All 10 IPL Franchises on...",
+    metaTitle: "Sports Ministry to Meet IPL Franchises on January 13, 2027",
+    metaDescription: "The Sports Ministry will meet all 10 IPL franchises on January 13 to discuss how their commercial experience could help grow other Indian sports leagues.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247id-com-2027-01-01-2.webp',
+    heroImageAlt: "Indian sports administrators and franchise representatives meeting around a conference table",
+    heroImageCaption: "AI-generated editorial illustration of a sports-industry meeting; it does not depict actual IPL officials or the scheduled meeting.",
+    heroImageWidth: 348,
+    heroImageHeight: 441,
+    summary: "The Sports Ministry will meet all 10 IPL franchises on January 13 to discuss how their commercial experience could help grow other Indian sports leagues.",
+    tableOfContents: [
+      { id: "a-new-conversation-around-the-ipl-model", label: "A new conversation around the IPL model" },
+      { id: "why-franchise-experience-matters", label: "Why franchise experience matters" },
+      { id: "which-sports-could-benefit", label: "Which sports could benefit" },
+      { id: "what-happens-next", label: "What happens next" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-new-conversation-around-the-ipl-model">A new conversation around the IPL model</h2>
+      <p>The Sports Ministry is set to meet representatives of all 10 IPL franchises in New Delhi on 13 January 2027. The meeting is expected to explore how the franchise ecosystem can help strengthen other sports and professional leagues in India.</p>
+      <h2 id="why-franchise-experience-matters">Why franchise experience matters</h2>
+      <p>The IPL has built a powerful commercial model around team ownership, sponsorship, broadcasting and fan engagement. Government officials are interested in whether some of that experience can be adapted for sports that have struggled to attract consistent private investment.</p>
+      <h2 id="which-sports-could-benefit">Which sports could benefit</h2>
+      <p>Earlier discussions around the wider initiative have included leagues such as the Hockey India League, Pro Kabaddi League and Prime Volleyball League. The objective is to encourage financially sustainable competitions and long-term partnerships rather than short-term spending alone.</p>
+      <h2 id="what-happens-next">What happens next</h2>
+      <p>The meeting is expected to be exploratory. No franchise investment commitments or final league plans have been announced. Any practical outcome will depend on the discussions between the Ministry, BCCI and franchise representatives.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The Sports Ministry has scheduled a meeting with representatives of all 10 IPL franchises in New Delhi on 13 January.</li>
+        <li>The discussion is expected to focus on how franchise owners can contribute to the growth of other sports and professional leagues.</li>
+        <li>It will be the Ministry’s first direct interaction with the IPL franchises as a group.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India – meeting scheduled for January 13: <a href="https://timesofindia.indiatimes.com/sports/more-sports/others/sports-ministry-to-meet-ipl-franchises-on-january-11-in-delhi-sources/articleshow/137221864.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        <li>Times of India – meeting details and wider league context: <a href="https://timesofindia.indiatimes.com/sports/more-sports/others/sports-ministry-to-meet-ipl-franchises-on-january-11-in-delhi-sources/amp_articleshow/137221864.cms" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'brisbane-heat-adelaide-strikers-three-run-bbl-win',
     title: "Brisbane Heat Snatch Last-Ball BBL Thriller to Move Top of the Table",
     shortTitle: "Brisbane Heat Snatch Last-Ball BBL Thriller to Move...",
